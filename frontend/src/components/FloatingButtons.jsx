@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { ChevronUp } from "lucide-react";
 
-const WHATSAPP_NUMBER = "919821114436"; // replace with the client's number, digits only
+const WHATSAPP_NUMBER = "919821114436"; // digits only
 
 function WhatsAppIcon({ size = 30 }) {
   return (
@@ -35,7 +35,7 @@ export default function FloatingButtons() {
       <a
         href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent("Hi! I'd like to know more about your trips.")}`}
         target="_blank" rel="noreferrer" aria-label="Chat on WhatsApp"
-        className="grid h-14 w-14 place-items-center rounded-full bg-brand-600 text-white shadow-xl ring-4 ring-white/70 transition hover:scale-105 hover:bg-brand-700 sm:h-16 sm:w-16">
+        className="grid h-14 w-14 place-items-center rounded-full bg-brand-600 text-white shadow-lg transition hover:scale-105 hover:bg-brand-700 sm:h-16 sm:w-16">
         <WhatsAppIcon />
       </a>
     </div>

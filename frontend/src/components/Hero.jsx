@@ -47,8 +47,9 @@ export default function Hero() {
   const dateLabel = new Date(nextDeparture.date).toLocaleDateString("en-GB", { day: "numeric", month: "short" });
 
   return (
-    <div className="relative mb-14 px-3 sm:mb-16 sm:px-4">
-      <section className="relative flex min-h-[40rem] flex-col overflow-hidden rounded-t-none rounded-b-[1.75rem] text-white sm:min-h-[calc(100svh-4rem)] sm:rounded-b-[2.5rem]">
+    <div className="bg-slate-50 pb-28 sm:pb-32">
+<div className="relative px-3 sm:px-4">
+      <section className="relative flex min-h-16 flex-col overflow-hidden rounded-[1.75rem] text-white sm:min-h-[calc(100svh-1rem)] sm:rounded-[2.5rem]">
         <HeroVideo clips={CLIPS} poster="/videos/hero-poster.jpg" disabled={videoOff} />
 
         <button onClick={() => setVideoOff((v) => !v)} aria-pressed={videoOff}
@@ -84,7 +85,7 @@ export default function Hero() {
         </div>
 
         {/* Stats: one scrollable row on mobile, centered on desktop */}
-        <div className="relative z-10 px-4 pb-14 sm:pb-16">
+        <div className="relative z-10 px-4 pb-24 sm:pb-28">
           <div className="no-scrollbar mx-auto flex max-w-6xl gap-2 overflow-x-auto border-t border-white/20 pt-5 lg:justify-center">
             {stats.map((s) => (
               <span key={s} className="shrink-0 whitespace-nowrap rounded-full border border-white/30 bg-black/25 px-4 py-2 text-sm font-medium backdrop-blur">
@@ -109,7 +110,8 @@ export default function Hero() {
           </p>
           <span className="flex shrink-0 items-center gap-1 font-bold text-brand-700">See it <ArrowRight size={18} /></span>
         </a>
-      )}
+           )}
+    </div>
     </div>
   );
 }

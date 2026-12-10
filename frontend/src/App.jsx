@@ -1,27 +1,65 @@
-import { useState, useCallback, lazy, Suspense } from "react";
+import { useState, useCallback, useEffect, lazy, Suspense } from "react";
+import { BrowserRouter, Routes, Route, useLocation, useNavigate } from "react-router-dom";
 import AnnouncementBar from "./components/AnnouncementBar";
 import Header from "./components/Header";
 import Hero from "./components/Hero";
-import ErrorBoundary from "./components/ErrorBoundary";
 import FloatingButtons from "./components/FloatingButtons";
+import ErrorBoundary from "./components/ErrorBoundary";
+import Page from "./pages/Page";
 
-// Drawer is only needed after a click, so load it lazily (smaller first load).
 const MenuDrawer = lazy(() => import("./components/MenuDrawer"));
 
-export default function App() {
+function Layout() {
   const [menuOpen, setMenuOpen] = useState(false);
   const close = useCallback(() => setMenuOpen(false), []);
+  const navigate = useNavigate();
+  const { pathname } = useLocation();
+
+  // Start every new page at the top
+  useEffect(() => { window.scrollTo(0, 0); }, [pathname]);
+
+  // Makes every internal link (href="/something") switch pages without a full reload
+  useEffect(() => {
+    const onClick = (e) => {
+      const a = e.target.closest("a");
+      if (!a || e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || a.target === "_blank") return;
+      const href = a.getAttribute("href");
+      if (!href || !href.startsWith("/")) return;
+      e.preventDefault();
+      navigate(href);
+    };
+    document.addEventListener("click", onClick);
+    return () => document.removeEventListener("click", onClick);
+  }, [navigate]);
+
   return (
-    <ErrorBoundary>
+    <>
       <AnnouncementBar />
       <Header onMenu={() => setMenuOpen(true)} />
-      <Hero />
+
+      <Routes>
+        <Route path="/" element={<Hero />} />
+        {/* Add real pages ABOVE the catch-all, e.g.
+            <Route path="/explore" element={<Explore />} /> */}
+        <Route path="*" element={<Page />} />
+      </Routes>
+
       <FloatingButtons />
       {menuOpen && (
         <Suspense fallback={null}>
           <MenuDrawer open={menuOpen} onClose={close} />
         </Suspense>
       )}
+    </>
+  );
+}
+
+export default function App() {
+  return (
+    <ErrorBoundary>
+      <BrowserRouter>
+        <Layout />
+      </BrowserRouter>
     </ErrorBoundary>
   );
 }
