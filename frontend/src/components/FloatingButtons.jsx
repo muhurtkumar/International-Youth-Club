@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { ChevronUp } from "lucide-react";
 
-const WHATSAPP_NUMBER = "919821114436"; // digits only
+const WHATSAPP_NUMBER = "917827956046"; // digits only
 
 function WhatsAppIcon({ size = 30 }) {
   return (
