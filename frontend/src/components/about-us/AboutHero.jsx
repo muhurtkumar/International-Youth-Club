@@ -1,3 +1,5 @@
+import heroImage from "../../assets/about-us/hero-banner.jpg";
+
 export default function AboutHero() {
   return (
     <section
@@ -5,7 +7,7 @@ export default function AboutHero() {
       className="relative flex min-h-[300px] items-center justify-center overflow-hidden bg-[#164a46] sm:min-h-[380px] lg:min-h-[430px]"
     >
       <img
-        src="/about-us/hero-banner.jpg"
+        src={heroImage}
         alt="Illustrated group of young travellers walking with a trip captain"
         referrerPolicy="no-referrer"
         className="absolute inset-0 h-full w-full object-cover object-center"

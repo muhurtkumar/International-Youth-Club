@@ -1,3 +1,6 @@
+import founder from "../../assets/about-us/founder.png";
+import cofounder from "../../assets/about-us/cofounder.png";
+
 function InstagramIcon({ size = 18 }) {
   return (
     <svg
@@ -31,42 +34,18 @@ const INSTAGRAM_URL =
 
 const teamMembers = [
   {
-    name: "Sanyam Sharma",
+    name: "Laviral Kalra",
     role: "CEO, Founder",
-    image: "/about-us/team-sanyam.jpg",
-    initials: "SS",
+    image: founder,
+    initials: "LK",
     instagram: INSTAGRAM_URL,
   },
   {
-    name: "Sourabh Singh",
-    role: "CTO, Founder",
-    image: "/about-us/team-sourabh.jpg",
-    initials: "SS",
+    name: "Ankit Verma",
+    role: "Co Founder",
+    image: cofounder,
+    initials: "AV",
     instagram: INSTAGRAM_URL,
-    linkedin: "https://www.linkedin.com",
-  },
-  {
-    name: "Nitisha",
-    role: "Creatives Head",
-    image: "/about-us/team-nitisha.jpg",
-    initials: "N",
-    instagram: INSTAGRAM_URL,
-    linkedin: "https://www.linkedin.com",
-  },
-  {
-    name: "Akhil Rana",
-    role: "Branding & Social",
-    image: "/about-us/team-akhil.jpg",
-    initials: "AR",
-    instagram: INSTAGRAM_URL,
-  },
-  {
-    name: "Aman Sharma",
-    role: "Accounts Executive Head",
-    image: null,
-    initials: "AS",
-    instagram: INSTAGRAM_URL,
-    linkedin: "https://www.linkedin.com",
   },
 ];
 
@@ -116,7 +95,7 @@ export default function AboutTeam() {
                   src={member.image}
                   alt={`${member.name}, ${member.role}`}
                   referrerPolicy="no-referrer"
-                  className="h-full w-full object-cover grayscale transition-transform duration-500 group-hover:scale-105"
+                  className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                 />
               ) : (
                 <div className="flex h-full w-full items-center justify-center bg-gradient-to-br from-neutral-700 via-neutral-800 to-neutral-950">

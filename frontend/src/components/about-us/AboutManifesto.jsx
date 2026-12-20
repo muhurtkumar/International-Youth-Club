@@ -1,3 +1,4 @@
+import founder from "../../assets/about-us/founder.png"; 
 const manifestoLines = [
   "We are creators first, operators second.",
   "We believe itineraries should feel like zines.",
@@ -31,7 +32,7 @@ export default function AboutManifesto() {
             {/* Monochrome studio photo */}
             <div className="relative min-h-[280px] overflow-hidden rounded-2xl bg-neutral-800 sm:min-h-[380px]">
               <img
-                src="/about-us/manifesto-studio.jpg"
+                src={founder}
                 alt="International Youth Club founders reviewing trip plans in the studio"
                 referrerPolicy="no-referrer"
                 className="h-full w-full object-cover grayscale"
