@@ -5,17 +5,18 @@ export default function ContactUs() {
   return (
     <main>
       {/* Top heading band */}
-      <section className="bg-white px-5 pb-12 pt-14 text-center sm:px-8 sm:pb-14 sm:pt-16">
-        <div className="mx-auto max-w-3xl">
+      <section className="bg-white px-5 pb-12 pt-14 text-center sm:px-8 sm:pb-14 sm:pt-16 lg:pb-16 lg:pt-20">
+        <div className="mx-auto max-w-5xl">
           <h1
-            className="font-extrabold leading-[1.08] tracking-tight text-neutral-950"
-            style={{ fontSize: "clamp(2.25rem, 5vw, 3.75rem)" }}
+            className="font-extrabold leading-[1.06] tracking-tight text-neutral-950"
+            style={{ fontSize: "clamp(2.5rem, 6.2vw, 5.25rem)" }}
           >
             Get In Touch With Us
           </h1>
-          <p className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-neutral-600 sm:text-base">
+          <p className="mx-auto mt-5 max-w-4xl text-base leading-relaxed text-neutral-600 sm:text-lg lg:text-xl">
             Have questions about our trips or planning your next getaway? We&apos;re here to
-            help. Reach out for inquiries, assistance, or travel advice.
+            help. <br className="hidden sm:block" />
+            Reach out for inquiries, assistance, or travel advice.
           </p>
         </div>
       </section>
