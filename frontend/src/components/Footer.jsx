@@ -83,7 +83,7 @@ const exploreLinks = [
 ];
 
 const aboutLinks = [
-  { label: "Our Story", href: "/about" },
+  { label: "Our Story", href: "/about-us" },
   { label: "Testimonials", href: "/testimonials" },
   { label: "Careers", href: "/careers" },
   { label: "Who Travel With Us", href: "/who" },
