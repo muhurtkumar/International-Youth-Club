@@ -7,6 +7,7 @@ import FloatingButtons from "./components/FloatingButtons";
 import ErrorBoundary from "./components/ErrorBoundary";
 import Page from "./pages/Page";
 import FindYourNextTrip from "./components/FindYourNextTrip";
+import Footer from "./components/Footer";
 
 const MenuDrawer = lazy(() => import("./components/MenuDrawer"));
 
@@ -45,6 +46,7 @@ function Layout() {
         <Route path="*" element={<Page />} />
       </Routes>
 
+      <Footer />
       <FloatingButtons />
       {menuOpen && (
         <Suspense fallback={null}>

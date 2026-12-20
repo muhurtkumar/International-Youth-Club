@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import { Search, VideoOff, Video, Star, ArrowRight } from "lucide-react";
+import { Search, VideoOff, Video, ArrowRight } from "lucide-react";
 import HeroVideo from "./HeroVideo";
 import { quickChips, searchHints } from "../data/navData";
 
@@ -8,7 +8,7 @@ const CLIPS = ["/videos/hero.mp4"];
 const stats = [
   "★ 4.9 rated by travellers",
   "10K+ travellers hosted",
-  "265K on Instagram",
+  "20.5K on Instagram",
   "23 destinations",
   "24×7 support on trip",
   "Trips from ₹17,999",
@@ -30,7 +30,7 @@ export default function Hero() {
   const [hint, setHint] = useState(0);
 
   useEffect(() => {
-    try { localStorage.setItem("hero-video-off", videoOff ? "1" : "0"); } catch {}
+    try { localStorage.setItem("hero-video-off", videoOff ? "1" : "0"); } catch { /* ignore storage errors */ }
   }, [videoOff]);
 
   useEffect(() => {

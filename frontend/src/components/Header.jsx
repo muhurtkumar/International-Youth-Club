@@ -37,7 +37,9 @@ function WhatsAppIcon({ size = 24 }) {
   );
 }
 
-const WHATSAPP = "https://wa.me/919821114436";
+const WHATSAPP = "https://wa.me/917827956046";
+const INSTAGRAM_URL =
+  "https://www.instagram.com/internationalyouthclub?lqvp=MWNrc2o3ZWZ5bXRidw%3D%3D";
 
 function DropPanel({ menu }) {
   if (menu === "founders")
@@ -107,16 +109,18 @@ export default function Header({ onMenu }) {
         </a>
         <div className="flex items-center gap-2 sm:gap-3">
           <a
-            href="https://instagram.com"
+            href={INSTAGRAM_URL}
+            target="_blank"
+            rel="noreferrer"
             className="hidden items-center gap-2 rounded-full border border-neutral-200 px-4 py-2.5 text-sm font-medium hover:border-brand-500 md:flex"
           >
-            <InstagramIcon size={20} className="text-pink-600" /> 265k
+            <InstagramIcon size={20} className="text-pink-600" /> 20.5k
           </a>
           <a
-            href="tel:+919821114436"
+            href="tel:+917827956046"
             className="hidden items-center gap-2 rounded-full border border-neutral-200 px-4 py-2.5 text-sm font-medium hover:border-brand-500 sm:flex"
           >
-            <Phone size={18} /> +91 98211 14436
+            <Phone size={18} /> +91 78279 56046
           </a>
           <a
             href={WHATSAPP}

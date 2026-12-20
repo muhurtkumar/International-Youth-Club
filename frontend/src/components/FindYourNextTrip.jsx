@@ -2,7 +2,7 @@ import { useState, useRef, useEffect, useCallback, useMemo } from "react";
 import { ChevronLeft, ChevronRight, Star, CalendarDays, Car, Phone, ArrowUpRight, Tag } from "lucide-react";
 import { tripFilters, trips } from "../data/trips";
 
-const PHONE = "+919821114436";
+const PHONE = "+917827956046";
 const inr = (n) => "₹" + n.toLocaleString("en-IN");
 
 function TripCard({ trip }) {
