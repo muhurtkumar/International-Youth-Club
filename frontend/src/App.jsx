@@ -7,9 +7,9 @@ import FloatingButtons from "./components/FloatingButtons";
 import ErrorBoundary from "./components/ErrorBoundary";
 import Page from "./pages/Page";
 import AboutUs from "./pages/AboutUs";
+import ContactUs from "./pages/ContactUs";
 import FindYourNextTrip from "./components/FindYourNextTrip";
 import Footer from "./components/Footer";
-import ExploreTrips from "./pages/ExploreTrips";
 
 const MenuDrawer = lazy(() => import("./components/MenuDrawer"));
 
@@ -43,8 +43,8 @@ function Layout() {
 
       <Routes>
         <Route path="/" element={<><Hero /><FindYourNextTrip /></>} />
-        <Route path="/explore" element={<ExploreTrips />} />
         <Route path="/about-us" element={<AboutUs />} />
+        <Route path="/contact-us" element={<ContactUs />} />
         {/* Add real pages ABOVE the catch-all, e.g.
             <Route path="/explore" element={<Explore />} /> */}
         <Route path="*" element={<Page />} />

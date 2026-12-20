@@ -53,7 +53,7 @@ export const drawerSections = [
     { label: "Reels", href: "/reels", icon: PlayCircle },
     { label: "Testimonials", href: "/testimonials", icon: Heart },
     { label: "Sale Offers", href: "/offers", icon: ExternalLink },
-    { label: "About Us", href: "/about", icon: HeartHandshake },
+    { label: "About Us", href: "/about-us", icon: HeartHandshake },
     { label: "Who Travel With Us", href: "/who", icon: Users },
     { label: "What We Offer", href: "/offer", icon: Ticket },
   ]},
@@ -76,7 +76,7 @@ export const drawerSections = [
   { title: "More", items: [
     { label: "Linktree", href: "https://linktr.ee/", icon: Link2, external: true },
     { label: "Careers", href: "/careers", icon: Building2 },
-    { label: "Contact Us", href: "/contact", icon: MessageCircle },
+    { label: "Contact Us", href: "/contact-us", icon: MessageCircle },
     { label: "Payment", href: "/payment", icon: IndianRupee },
     { label: "No Cost EMI", href: "/emi", icon: CreditCard },
     { label: "Gift Cards", href: "/gift-cards", icon: Gift },

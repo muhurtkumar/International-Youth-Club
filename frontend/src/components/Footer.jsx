@@ -91,7 +91,7 @@ const aboutLinks = [
 ];
 
 const supportLinks = [
-  { label: "Contact Us", href: "/contact" },
+  { label: "Contact Us", href: "/contact-us" },
   { label: "Book Now", href: "/upcoming" },
   { label: "Payment", href: "/payment" },
   { label: "No COST EMI", href: "/emi" },

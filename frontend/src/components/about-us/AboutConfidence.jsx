@@ -66,7 +66,7 @@ export default function AboutConfidence() {
 
             <div>
               <a
-                href="/contact"
+                href="/contact-us"
                 className="inline-flex items-center gap-1.5 text-base font-bold text-brand-600 transition-colors duration-150 hover:text-brand-700"
               >
                 Get in touch
