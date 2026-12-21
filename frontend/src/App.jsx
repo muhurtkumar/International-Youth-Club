@@ -1,11 +1,5 @@
 import { useState, useCallback, useEffect, lazy, Suspense } from "react";
-import {
-  BrowserRouter,
-  Routes,
-  Route,
-  useLocation,
-  useNavigate,
-} from "react-router-dom";
+import { BrowserRouter, Routes, Route, useLocation, useNavigate } from "react-router-dom";
 import AnnouncementBar from "./components/AnnouncementBar";
 import Header from "./components/Header";
 import Hero from "./components/Hero";
@@ -19,9 +13,9 @@ import FindYourNextTrip from "./components/FindYourNextTrip";
 import UpcomingCommunityTrips from "./components/UpcomingCommunityTrips";
 import DestinationBannerCarousel from "./components/DestinationBannerCarousel";
 import DestinationCarousel from "./components/DestinationCarousel";
+import VisaAssistance from "./components/VisaAssistance";
 import { worldAdventures, domesticGetaways } from "./data/destinations";
 import Footer from "./components/Footer";
-import ExploreTrips from "./pages/ExploreTrips";
 
 const MenuDrawer = lazy(() => import("./components/MenuDrawer"));
 
@@ -32,24 +26,13 @@ function Layout() {
   const { pathname } = useLocation();
 
   // Start every new page at the top
-  useEffect(() => {
-    window.scrollTo(0, 0);
-  }, [pathname]);
+  useEffect(() => { window.scrollTo(0, 0); }, [pathname]);
 
   // Makes every internal link (href="/something") switch pages without a full reload
   useEffect(() => {
     const onClick = (e) => {
       const a = e.target.closest("a");
-      if (
-        !a ||
-        e.defaultPrevented ||
-        e.button !== 0 ||
-        e.metaKey ||
-        e.ctrlKey ||
-        e.shiftKey ||
-        a.target === "_blank"
-      )
-        return;
+      if (!a || e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || a.target === "_blank") return;
       const href = a.getAttribute("href");
       if (!href || !href.startsWith("/")) return;
       e.preventDefault();
@@ -91,14 +74,15 @@ function Layout() {
                 viewAllHref="/india"
                 viewAllLabel="View All"
               />
+              <VisaAssistance />
             </>
           }
         />
         <Route path="/about-us" element={<AboutUs />} />
         <Route path="/contact-us" element={<ContactUs />} />
         <Route path="/what-we-offer" element={<WhatWeOffer />} />
-        <Route path="/explore" element={<ExploreTrips />} />
-        {/* Add real pages ABOVE the catch-all, e.g.*/} 
+        {/* Add real pages ABOVE the catch-all, e.g.
+            <Route path="/explore" element={<Explore />} /> */}
         <Route path="*" element={<Page />} />
       </Routes>
 
