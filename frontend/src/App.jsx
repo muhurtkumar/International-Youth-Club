@@ -8,8 +8,9 @@ import ErrorBoundary from "./components/ErrorBoundary";
 import Page from "./pages/Page";
 import AboutUs from "./pages/AboutUs";
 import ContactUs from "./pages/ContactUs";
-import WhatWeOffer from "./pages/WhatWeOffer";
+// import WhatWeOffer from "./pages/WhatWeOffer";
 import FindYourNextTrip from "./components/FindYourNextTrip";
+import UpcomingCommunityTrips from "./components/UpcomingCommunityTrips";
 import Footer from "./components/Footer";
 
 const MenuDrawer = lazy(() => import("./components/MenuDrawer"));
@@ -43,10 +44,10 @@ function Layout() {
       <Header onMenu={() => setMenuOpen(true)} />
 
       <Routes>
-        <Route path="/" element={<><Hero /><FindYourNextTrip /></>} />
+        <Route path="/" element={<><Hero /><FindYourNextTrip /><UpcomingCommunityTrips /></>} />
         <Route path="/about-us" element={<AboutUs />} />
         <Route path="/contact-us" element={<ContactUs />} />
-        <Route path="/what-we-offer" element={<WhatWeOffer />} />
+        {/* <Route path="/what-we-offer" element={<WhatWeOffer />} /> */}
         {/* Add real pages ABOVE the catch-all, e.g.
             <Route path="/explore" element={<Explore />} /> */}
         <Route path="*" element={<Page />} />
