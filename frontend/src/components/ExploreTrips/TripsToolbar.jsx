@@ -1,4 +1,4 @@
-import { ChevronDown, Grid2X2, List, X } from "lucide-react";
+import { ChevronDown, Grid2X2, List, X, SlidersHorizontal } from "lucide-react";
 import { filterOptions } from "../../data/filterOptions";
 
 const sortOptions = [
@@ -99,8 +99,9 @@ export default function TripsToolbar({
   setSortBy,
   view,
   setView,
-  selectedFilters = {},
+  selectedFilters,
   setSelectedFilters,
+  onOpenFilters,
 }) {
   const activeFilters = getActiveFilters(selectedFilters);
 
@@ -174,6 +175,16 @@ export default function TripsToolbar({
 
       {/* Sort and View Controls */}
       <div className="flex items-center gap-3">
+
+        {/* Filters Button - Medium and Small Screens */}
+        <button
+            type="button"
+            onClick={onOpenFilters}
+            className="flex cursor-pointer items-center gap-2 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm font-medium text-ink-800 hover:bg-neutral-50 lg:hidden"
+            >
+            <SlidersHorizontal size={17} />
+            Filters
+        </button>
 
         {/* Sort Dropdown */}
         <label className="flex items-center gap-2">

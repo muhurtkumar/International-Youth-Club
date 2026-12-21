@@ -7,6 +7,8 @@ import TripsGrid from "../components/ExploreTrips/TripsGrid";
 import { trips } from "../data/trips";
 
 export default function ExploreTrips() {
+  const [isFilterOpen, setIsFilterOpen] = useState(false);
+
   const [searchQuery, setSearchQuery] = useState("");
 
   const [selectedFilters, setSelectedFilters] = useState({
@@ -46,16 +48,20 @@ export default function ExploreTrips() {
             setView={setView}
             selectedFilters={selectedFilters}
             setSelectedFilters={setSelectedFilters}
+            onOpenFilters={() => setIsFilterOpen(true)}
           />
         </div>
 
         {/* Filters and Trips */}
-        <div className="grid grid-cols-1 gap-8 lg:grid-cols-[320px_minmax(0,1fr)]">
+        <div className="grid grid-cols-1 items-start gap-8 lg:grid-cols-[320px_minmax(0,1fr)]">
 
           {/* Filter Sidebar */}
           <FilterSidebar
             selectedFilters={selectedFilters}
             setSelectedFilters={setSelectedFilters}
+            isOpen={isFilterOpen}
+            onClose={() => setIsFilterOpen(false)}
+            resultCount={resultCount}
           />
 
           {/* Trips Grid */}
