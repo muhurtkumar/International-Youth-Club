@@ -12,7 +12,12 @@ import kashmirSnowfallImage from "../../assets/what-we-offer/kashmir.avif";
 import rainfallImage from "../../assets/what-we-offer/rainfall.avif";
 import banarasBoatImage from "../../assets/what-we-offer/banaras-boat.avif";
 import gangaAartiCloseupImage from "../../assets/what-we-offer/gangaAarti.avif";
-
+import ladakhRidersImage from "../../assets/what-we-offer/ladakh-riders.avif";
+import ladakhPassImage from "../../assets/what-we-offer/ladakh-pass.avif";
+import spitiBikersImage from "../../assets/what-we-offer/spitibikers.avif";
+import trailsImage from "../../assets/what-we-offer/trails.avif";
+import mountainsImage from "../../assets/what-we-offer/mountains.avif";
+import randomImage from "../../assets/what-we-offer/random.avif";
 const experiences = [
   {
     id: "ladakh",
@@ -23,10 +28,12 @@ const experiences = [
     alt: "Milky Way arching above high-altitude Ladakh peaks and lake",
     reverse: false,
     glimpses: [
-      { src: "/what-we-offer/ladakh-riders.jpg", alt: "Solo rider on Ladakh canyon highway" },
-      { src: "/what-we-offer/ladakh-pass.jpg", alt: "Winding mountain switchbacks in Ladakh" },
-      { src: "/what-we-offer/ladakh-milkyway.jpg", alt: "Starry Milky Way night over Ladakh lake" },
-      { src: "/what-we-offer/spiti-winter.jpg", alt: "High-altitude Himalayan winter valley" },
+      { src: ladakhRidersImage, alt: "Solo rider on Ladakh canyon highway" },
+      { src: ladakhPassImage, alt: "Winding mountain switchbacks in Ladakh" },
+      { src: spitiBikersImage, alt: "Bikers riding through Spiti Valley" },
+      { src: trailsImage, alt: "Scenic hiking trails in the mountains" },
+      { src: mountainsImage, alt: "Snow-capped mountains under a blue sky" },
+      { src: randomImage, alt: "Random scenic landscape" },
     ],
   },
   {
