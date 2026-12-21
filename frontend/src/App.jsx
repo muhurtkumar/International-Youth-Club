@@ -8,6 +8,7 @@ import ErrorBoundary from "./components/ErrorBoundary";
 import Page from "./pages/Page";
 import AboutUs from "./pages/AboutUs";
 import ContactUs from "./pages/ContactUs";
+import WhatWeOffer from "./pages/WhatWeOffer";
 import FindYourNextTrip from "./components/FindYourNextTrip";
 import Footer from "./components/Footer";
 
@@ -45,6 +46,7 @@ function Layout() {
         <Route path="/" element={<><Hero /><FindYourNextTrip /></>} />
         <Route path="/about-us" element={<AboutUs />} />
         <Route path="/contact-us" element={<ContactUs />} />
+        <Route path="/what-we-offer" element={<WhatWeOffer />} />
         {/* Add real pages ABOVE the catch-all, e.g.
             <Route path="/explore" element={<Explore />} /> */}
         <Route path="*" element={<Page />} />
