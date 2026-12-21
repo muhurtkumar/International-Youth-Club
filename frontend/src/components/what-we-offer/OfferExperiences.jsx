@@ -5,7 +5,7 @@ import milkyWayImage from "../../assets/what-we-offer/milky_way.avif";
 import northernLightsImage from "../../assets/what-we-offer/northern-lights.avif";
 import spitiWinterImage from "../../assets/what-we-offer/spitiWinter.avif";
 import scubaDivingImage from "../../assets/what-we-offer/scubaDiving.avif";
-import laTomatinaImage from "../../assets/what-we-offer/laTomatina.avif";
+import laTomatinaImage from "../../assets/what-we-offer/LaTomatina.avif";
 import musicFestivalImage from "../../assets/what-we-offer/musicFestival.avif";
 import gangaAartiImage from "../../assets/what-we-offer/ganga-aarti.avif";
 import kashmirSnowfallImage from "../../assets/what-we-offer/kashmir.avif";
