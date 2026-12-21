@@ -10,6 +10,8 @@ import AboutUs from "./pages/AboutUs";
 import ContactUs from "./pages/ContactUs";
 import WhatWeOffer from "./pages/WhatWeOffer";
 import FindYourNextTrip from "./components/FindYourNextTrip";
+import UpcomingCommunityTrips from "./components/UpcomingCommunityTrips";
+import DestinationBannerCarousel from "./components/DestinationBannerCarousel";
 import Footer from "./components/Footer";
 import ExploreTrips from "./pages/ExploreTrips";
 
@@ -44,7 +46,7 @@ function Layout() {
       <Header onMenu={() => setMenuOpen(true)} />
 
       <Routes>
-        <Route path="/" element={<><Hero /><FindYourNextTrip /></>} />
+        <Route path="/" element={<><Hero /><FindYourNextTrip /><UpcomingCommunityTrips /><DestinationBannerCarousel /></>} />
         <Route path="/about-us" element={<AboutUs />} />
         <Route path="/contact-us" element={<ContactUs />} />
         <Route path="/what-we-offer" element={<WhatWeOffer />} />
