@@ -21,6 +21,7 @@ import DestinationBannerCarousel from "./components/DestinationBannerCarousel";
 import DestinationCarousel from "./components/DestinationCarousel";
 import { worldAdventures, domesticGetaways } from "./data/destinations";
 import Footer from "./components/Footer";
+import ExploreTrips from "./pages/ExploreTrips";
 
 const MenuDrawer = lazy(() => import("./components/MenuDrawer"));
 
@@ -96,8 +97,8 @@ function Layout() {
         <Route path="/about-us" element={<AboutUs />} />
         <Route path="/contact-us" element={<ContactUs />} />
         <Route path="/what-we-offer" element={<WhatWeOffer />} />
-        {/* Add real pages ABOVE the catch-all, e.g. */}
-        {/* <Route path="/explore" element={<Explore />} /> */}
+        <Route path="/explore" element={<ExploreTrips />} />
+        {/* Add real pages ABOVE the catch-all, e.g.*/} 
         <Route path="*" element={<Page />} />
       </Routes>
 

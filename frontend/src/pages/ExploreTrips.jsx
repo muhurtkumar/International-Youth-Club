@@ -1,13 +1,22 @@
 import { useState } from "react";
 import SearchBar from "../components/ExploreTrips/SearchBar";
 import FilterSidebar from "../components/ExploreTrips/FilterSidebar";
+import TripsToolbar from "../components/ExploreTrips/TripsToolbar";
+import TripsGrid from "../components/ExploreTrips/TripsGrid";
+
+import { trips } from "../data/trips";
 
 export default function ExploreTrips() {
   const [searchQuery, setSearchQuery] = useState("");
+
   const [selectedFilters, setSelectedFilters] = useState({
     destination: "all",
     priceRange: "",
   });
+
+  const [sortBy, setSortBy] = useState("price-high");
+  const [view, setView] = useState("grid");
+  const [resultCount, setResultCount] = useState(trips.length);
 
   return (
     <section className="min-h-screen bg-white px-4 py-8 sm:px-6 lg:px-8">
@@ -26,8 +35,22 @@ export default function ExploreTrips() {
           />
         </div>
 
-        {/* Filters and Trips Layout */}
-        <div className="mt-10 grid grid-cols-1 gap-8 lg:grid-cols-[320px_minmax(0,1fr)]">
+        {/* Results Toolbar */}
+        <div className="mt-10 mb-6">
+          <TripsToolbar
+            resultCount={resultCount}
+            totalTrips={trips.length}
+            sortBy={sortBy}
+            setSortBy={setSortBy}
+            view={view}
+            setView={setView}
+            selectedFilters={selectedFilters}
+            setSelectedFilters={setSelectedFilters}
+          />
+        </div>
+
+        {/* Filters and Trips */}
+        <div className="grid grid-cols-1 gap-8 lg:grid-cols-[320px_minmax(0,1fr)]">
 
           {/* Filter Sidebar */}
           <FilterSidebar
@@ -35,13 +58,17 @@ export default function ExploreTrips() {
             setSelectedFilters={setSelectedFilters}
           />
 
-          {/* Trips Content - Coming Next */}
-          <div>
-            {/* Results toolbar and TripsGrid will go here */}
-          </div>
+          {/* Trips Grid */}
+          <TripsGrid
+            trips={trips}
+            searchQuery={searchQuery}
+            selectedFilters={selectedFilters}
+            sortBy={sortBy}
+            view={view}
+            setResultCount={setResultCount}
+          />
 
         </div>
-
       </div>
     </section>
   );
