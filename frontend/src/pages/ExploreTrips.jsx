@@ -3,6 +3,7 @@ import SearchBar from "../components/ExploreTrips/SearchBar";
 import FilterSidebar from "../components/ExploreTrips/FilterSidebar";
 import TripsToolbar from "../components/ExploreTrips/TripsToolbar";
 import TripsGrid from "../components/ExploreTrips/TripsGrid";
+import DestinationBannerCarousel from "../components/DestinationBannerCarousel";
 
 import { trips } from "../data/trips";
 
@@ -21,6 +22,7 @@ export default function ExploreTrips() {
   const [resultCount, setResultCount] = useState(trips.length);
 
   return (
+    <>
     <section className="min-h-screen bg-white px-4 py-8 sm:px-6 lg:px-8">
       <div className="mx-auto max-w-[1600px]">
 
@@ -77,5 +79,7 @@ export default function ExploreTrips() {
         </div>
       </div>
     </section>
+    <DestinationBannerCarousel />
+    </>
   );
 }

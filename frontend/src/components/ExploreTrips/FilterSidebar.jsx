@@ -223,21 +223,30 @@ export default function FilterSidebar({
                     type="button"
                     aria-label="Close filters"
                     onClick={onClose}
-                    className="fixed inset-0 z-40 cursor-pointer bg-black/50 transition-opacity lg:hidden"
+                    className="fixed inset-x-0 top-30 bottom-0 z-40 cursor-pointer bg-black/50 lg:hidden"
                 />
             )}
 
             {/* Filter Drawer / Desktop Sidebar */}
             <aside
                 className={`
-                    fixed inset-y-0 right-0 z-50
-                    flex h-dvh w-[min(90vw,400px)] flex-col
-                    overflow-hidden border-l border-neutral-200 bg-white
+                    fixed inset-x-0 bottom-0 top-30 z-50
+                    flex h-[calc(100dvh-7rem)] w-full flex-col
+                    overflow-hidden border-t border-neutral-200 bg-white
                     shadow-2xl transition-transform duration-300 ease-in-out
-                    ${isOpen ? "translate-x-0" : "translate-x-full"}
+
+                    ${isOpen ? "translate-y-0" : "translate-y-full"}
+
+                    md:inset-y-0 md:left-auto md:right-0 md:top-0
+                    md:h-dvh md:w-[min(90vw,400px)]
+                    md:border-l md:border-t-0
+                    md:translate-y-0
+                    ${isOpen ? "md:translate-x-0" : "md:translate-x-full"}
+
                     lg:sticky lg:top-6 lg:z-auto
                     lg:h-[calc(100vh-3rem)] lg:w-full
-                    lg:translate-x-0 lg:rounded-2xl lg:border lg:shadow-none
+                    lg:translate-x-0 lg:translate-y-0
+                    lg:rounded-2xl lg:border lg:shadow-none
                 `}
             >
                 {/* Header */}
