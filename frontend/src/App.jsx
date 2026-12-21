@@ -14,6 +14,8 @@ import UpcomingCommunityTrips from "./components/UpcomingCommunityTrips";
 import DestinationBannerCarousel from "./components/DestinationBannerCarousel";
 import DestinationCarousel from "./components/DestinationCarousel";
 import VisaAssistance from "./components/VisaAssistance";
+import TravelRevolution from "./components/TravelRevolution";
+import UnspokenAgreement from "./components/UnspokenAgreement";
 import { worldAdventures, domesticGetaways } from "./data/destinations";
 import Footer from "./components/Footer";
 
@@ -75,6 +77,8 @@ function Layout() {
                 viewAllLabel="View All"
               />
               <VisaAssistance />
+              <TravelRevolution />
+              <UnspokenAgreement />
             </>
           }
         />
