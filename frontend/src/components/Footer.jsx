@@ -87,7 +87,7 @@ const aboutLinks = [
   { label: "Testimonials", href: "/testimonials" },
   { label: "Careers", href: "/careers" },
   { label: "Who Travel With Us", href: "/who" },
-  { label: "What We Offer", href: "/offer" },
+  { label: "What We Offer", href: "/what-we-offer" },
 ];
 
 const supportLinks = [
