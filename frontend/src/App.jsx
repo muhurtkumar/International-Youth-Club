@@ -12,8 +12,10 @@ import WhatWeOffer from "./pages/WhatWeOffer";
 import FindYourNextTrip from "./components/FindYourNextTrip";
 import UpcomingCommunityTrips from "./components/UpcomingCommunityTrips";
 import DestinationBannerCarousel from "./components/DestinationBannerCarousel";
+import DestinationCarousel from "./components/DestinationCarousel";
+import VisaAssistance from "./components/VisaAssistance";
+import { worldAdventures, domesticGetaways } from "./data/destinations";
 import Footer from "./components/Footer";
-import ExploreTrips from "./pages/ExploreTrips";
 
 const MenuDrawer = lazy(() => import("./components/MenuDrawer"));
 
@@ -46,12 +48,41 @@ function Layout() {
       <Header onMenu={() => setMenuOpen(true)} />
 
       <Routes>
-        <Route path="/" element={<><Hero /><FindYourNextTrip /><UpcomingCommunityTrips /><DestinationBannerCarousel /></>} />
+        <Route
+          path="/"
+          element={
+            <>
+              <Hero />
+              <FindYourNextTrip />
+              <UpcomingCommunityTrips />
+              <DestinationBannerCarousel />
+              <DestinationCarousel
+                id="world-adventures-title"
+                titlePrefix="World"
+                titleRest=" Adventures"
+                subtitle="Embark on unforgettable journeys across continents."
+                items={worldAdventures}
+                viewAllHref="/international"
+                viewAllLabel="View All"
+              />
+              <DestinationCarousel
+                id="domestic-getaways-title"
+                titlePrefix="Dom"
+                titleRest="estic Getaways"
+                subtitle="Explore beautiful destinations within the country."
+                items={domesticGetaways}
+                viewAllHref="/india"
+                viewAllLabel="View All"
+              />
+              <VisaAssistance />
+            </>
+          }
+        />
         <Route path="/about-us" element={<AboutUs />} />
         <Route path="/contact-us" element={<ContactUs />} />
         <Route path="/what-we-offer" element={<WhatWeOffer />} />
-        <Route path="/explore" element={<ExploreTrips />} />
-        {/* Add real pages ABOVE the catch-all, e.g.*/} 
+        {/* Add real pages ABOVE the catch-all, e.g.
+            <Route path="/explore" element={<Explore />} /> */}
         <Route path="*" element={<Page />} />
       </Routes>
 

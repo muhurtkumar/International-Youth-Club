@@ -44,6 +44,8 @@ export default function ExploreTrips() {
             setSortBy={setSortBy}
             view={view}
             setView={setView}
+            selectedFilters={selectedFilters}
+            setSelectedFilters={setSelectedFilters}
           />
         </div>
 
