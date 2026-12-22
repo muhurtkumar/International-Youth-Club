@@ -11,6 +11,7 @@ import ContactUs from "./pages/ContactUs";
 import WhatWeOffer from "./pages/WhatWeOffer";
 import Disclaimer from "./pages/Disclaimer";
 import TermsAndConditions from "./pages/TermsAndConditions";
+import Support from "./pages/Support";
 import FindYourNextTrip from "./components/FindYourNextTrip";
 import Footer from "./components/Footer";
 
@@ -51,6 +52,7 @@ function Layout() {
         <Route path="/what-we-offer" element={<WhatWeOffer />} />
         <Route path="/disclaimer" element={<Disclaimer />} />
         <Route path="/terms" element={<TermsAndConditions />} />
+        <Route path="/support" element={<Support />} />
         {/* Add real pages ABOVE the catch-all, e.g.
             <Route path="/explore" element={<Explore />} /> */}
         <Route path="*" element={<Page />} />
