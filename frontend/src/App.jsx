@@ -17,6 +17,8 @@ import Cancellation from "./pages/Cancellation";
 import FindYourNextTrip from "./components/FindYourNextTrip";
 import Footer from "./components/Footer";
 import BookNow from "./pages/BookNow";
+import ExploreTrips from "./pages/ExploreTrips";
+import Careers from "./pages/Careers";
 
 const MenuDrawer = lazy(() => import("./components/MenuDrawer"));
 
@@ -50,6 +52,7 @@ function Layout() {
 
       <Routes>
         <Route path="/" element={<><Hero /><FindYourNextTrip /></>} />
+        <Route path="/explore" element={<ExploreTrips />} /> 
         <Route path="/about-us" element={<AboutUs />} />
         <Route path="/contact-us" element={<ContactUs />} />
         <Route path="/book-now" element={<BookNow />} />
@@ -59,7 +62,7 @@ function Layout() {
         <Route path="/support" element={<Support />} />
         <Route path="/privacy" element={<Privacy />} />
         <Route path="/cancellation" element={<Cancellation />} />
-        {/* <Route path="/explore" element={<Explore />} /> */}
+        <Route path="/careers" element={<Careers />} />
         <Route path="*" element={<Page />} />
       </Routes>
 
