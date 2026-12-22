@@ -45,6 +45,7 @@ function Layout() {
       <Header onMenu={() => setMenuOpen(true)} />
 
       <Routes>
+        <Route path="/" element={<><Hero /><FindYourNextTrip /></>} />
         <Route
           path="/"
           element={
@@ -77,11 +78,14 @@ function Layout() {
             </>
           }
         />
+        <Route path="/explore" element={<ExploreTrips />} />
         <Route path="/about-us" element={<AboutUs />} />
         <Route path="/contact-us" element={<ContactUs />} />
         <Route path="/what-we-offer" element={<WhatWeOffer />} />
-        {/* Add real pages ABOVE the catch-all, e.g.
-            <Route path="/explore" element={<Explore />} /> */}
+        <Route path="/disclaimer" element={<Disclaimer />} />
+        {/* Add real pages ABOVE the catch-all, e.g. */}
+            {/* <Route path="/explore" element={<Explore />} /> */}
+        {/* Add real pages ABOVE the catch-all, e.g.*/}
         <Route path="*" element={<Page />} />
       </Routes>
 
