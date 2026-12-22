@@ -1,5 +1,8 @@
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import TripCard from "./TripCard";
+import TripsPagination from "./TripsPagination";
+
+const PAGE_SIZE = 8;
 
 // FILTERING LOGIC
 
@@ -129,6 +132,7 @@ export default function TripsGrid({
   view = "grid",
   setResultCount,
 }) {
+  const [currentPage, setCurrentPage] = useState(1);
   // Filter trips
   const filteredTrips = trips.filter((trip) =>
     matchesTrip(trip, searchQuery, selectedFilters)
@@ -151,6 +155,32 @@ export default function TripsGrid({
         return b.price - a.price;
     }
   });
+
+    // Pagination calculations
+    const totalPages = Math.ceil(sortedTrips.length / PAGE_SIZE);
+
+    const safeCurrentPage = Math.min(
+        currentPage,
+        Math.max(1, totalPages)
+    );
+
+    const startIndex = (safeCurrentPage - 1) * PAGE_SIZE;
+
+    const currentTrips = sortedTrips.slice(
+        startIndex,
+        startIndex + PAGE_SIZE
+    );
+
+    // Change page
+    const goToPage = (page) => {
+    if (page < 1 || page > totalPages) return;
+      setCurrentPage(page);
+    };
+
+    // Reset page when filters or search change
+    useEffect(() => {
+      setCurrentPage(1);
+    }, [searchQuery, selectedFilters]);
 
   // Update result count in parent component
   useEffect(() => {
@@ -179,15 +209,25 @@ export default function TripsGrid({
               : "flex flex-col gap-6"
           }
         >
-          {sortedTrips.map((trip) => (
+          {currentTrips.map((trip) => (
             <TripCard
-              key={trip.slug}
-              trip={trip}
-              view={view}
+                key={trip.slug}
+                trip={trip}
+                view={view}
             />
           ))}
+
         </div>
       )}
+
+      {/* Pagination */}
+      {sortedTrips.length > 0 && (
+        <TripsPagination
+            currentPage={safeCurrentPage}
+            totalPages={totalPages}
+            onPageChange={goToPage}
+        />
+     )}
 
     </div>
   );
