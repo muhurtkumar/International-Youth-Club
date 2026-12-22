@@ -18,6 +18,7 @@ import spitiBikersImage from "../../assets/what-we-offer/spitibikers.avif";
 import trailsImage from "../../assets/what-we-offer/trails.avif";
 import mountainsImage from "../../assets/what-we-offer/mountains.avif";
 import randomImage from "../../assets/what-we-offer/random.avif";
+
 const experiences = [
   {
     id: "ladakh",
@@ -172,7 +173,8 @@ function GlimpsesRow({ items }) {
                 alt={item.alt}
                 referrerPolicy="no-referrer"
                 loading="lazy"
-                className="h-full w-full object-cover"
+                decoding="async"
+                className="h-full w-full object-cover transition-[scale,transform] duration-500 ease-out hover:scale-[1.02]"
               />
             </div>
           ))}
@@ -219,7 +221,9 @@ export default function OfferExperiences() {
                     src={exp.image}
                     alt={exp.alt}
                     referrerPolicy="no-referrer"
-                    className="h-full w-full object-cover"
+                    loading="lazy"
+                    decoding="async"
+                    className="h-full w-full object-cover transition-[scale,transform] duration-500 ease-out hover:scale-[1.02]"
                   />
                   {/* Mobile-only bottom scrim and overlaid title */}
                   <span
