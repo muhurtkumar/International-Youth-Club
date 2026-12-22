@@ -16,6 +16,7 @@ import Privacy from "./pages/Privacy";
 import Cancellation from "./pages/Cancellation";
 import FindYourNextTrip from "./components/FindYourNextTrip";
 import Footer from "./components/Footer";
+import BookNow from "./pages/BookNow";
 
 const MenuDrawer = lazy(() => import("./components/MenuDrawer"));
 
@@ -51,14 +52,14 @@ function Layout() {
         <Route path="/" element={<><Hero /><FindYourNextTrip /></>} />
         <Route path="/about-us" element={<AboutUs />} />
         <Route path="/contact-us" element={<ContactUs />} />
+        <Route path="/book-now" element={<BookNow />} />
         <Route path="/what-we-offer" element={<WhatWeOffer />} />
         <Route path="/disclaimer" element={<Disclaimer />} />
         <Route path="/terms" element={<TermsAndConditions />} />
         <Route path="/support" element={<Support />} />
         <Route path="/privacy" element={<Privacy />} />
         <Route path="/cancellation" element={<Cancellation />} />
-        {/* Add real pages ABOVE the catch-all, e.g.
-            <Route path="/explore" element={<Explore />} /> */}
+        {/* <Route path="/explore" element={<Explore />} /> */}
         <Route path="*" element={<Page />} />
       </Routes>
 
