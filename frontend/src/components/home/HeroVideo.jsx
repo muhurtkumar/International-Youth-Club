@@ -38,13 +38,12 @@ export default function HeroVideo({ clips, poster, disabled }) {
   };
 
   return (
-    <div className="absolute inset-0 ">
+    <div className="absolute inset-0 overflow-hidden">
       {poster && <img src={poster} alt="" className="absolute inset-0 h-full w-full object-cover" />}
       {!off && refs.map((r, i) => (
         <video key={i} ref={r} muted playsInline preload="auto" onEnded={handleEnded(i)}
           className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-300 ${i === active ? "opacity-100" : "opacity-0"}`} />
       ))}
-      <div className="absolute inset-0 bg-gradient-to-b from-black/30 via-black/20 to-black/60" />
     </div>
   );
 }
