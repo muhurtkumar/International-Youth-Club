@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import { Search, VideoOff, Video, ArrowRight } from "lucide-react";
 import HeroVideo from "./HeroVideo";
-import { quickChips, searchHints } from "../data/navData";
+import { quickChips, searchHints } from "../../data/navData";
 
 const CLIPS = ["/videos/hero.mp4"];
 

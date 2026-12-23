@@ -1,6 +1,6 @@
 import { useState, useEffect, useRef, useMemo, useCallback } from "react";
 import { ChevronLeft, ChevronRight, Compass } from "lucide-react";
-import { featuredBanners } from "../data/banners";
+import { featuredBanners } from "../../data/banners";
 
 const CLONES_PER_SIDE = 2;
 const AUTO_INTERVAL_MS = 2000;

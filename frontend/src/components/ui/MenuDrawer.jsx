@@ -1,6 +1,6 @@
 import { useEffect, useRef } from "react";
 import { X, ExternalLink } from "lucide-react";
-import { drawerSections } from "../data/navData";
+import { drawerSections } from "../../data/navData";
 
 export default function MenuDrawer({ open, onClose }) {
   const closeRef = useRef(null);

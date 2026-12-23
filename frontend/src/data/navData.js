@@ -37,7 +37,7 @@ export const mainNav = [
   { label: "International", menu: "international" },
   { label: "Events & Festivals", href: "/events", emoji: "🎉" },
   { label: "Long Weekends", href: "/long-weekends", emoji: "😎" },
-  { label: "Blogs", href: "/blogs", emoji: "📌" },
+  { label: "Blogs", href: "/travel-blogs", emoji: "📌" },
 ];
 
 export const founders = [
@@ -68,7 +68,7 @@ export const drawerSections = [
     { label: "Weekend Trips", href: "/weekend", icon: Car },
     { label: "Long Weekend Trips", href: "/long-weekends", icon: Bus },
     { label: "Testimonials", href: "/testimonials", icon: Heart },
-    { label: "Travel Blogs", href: "/blogs", icon: Rss },
+    { label: "Travel Blogs", href: "/travel-blogs", icon: Rss },
   ]},
   // Auto-built from `destinations`, so new countries show up here too.
   { title: "International Tours", items: destinations.international.map((d) => ({ label: `${d.name} Tour`, href: `/tours/${d.slug}`, icon: MapPin })) },

@@ -1,7 +1,7 @@
 import { useState, useRef, useEffect, useCallback, useMemo } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import TripCard from "./TripCard";
-import { tripFilters, trips } from "../data/trips";
+import { tripFilters, trips } from "../../data/trips";
 
 export default function FindYourNextTrip() {
   const [filter, setFilter] = useState("all");

@@ -3,7 +3,7 @@ import SearchBar from "../components/ExploreTrips/SearchBar";
 import FilterSidebar from "../components/ExploreTrips/FilterSidebar";
 import TripsToolbar from "../components/ExploreTrips/TripsToolbar";
 import TripsGrid from "../components/ExploreTrips/TripsGrid";
-import DestinationBannerCarousel from "../components/DestinationBannerCarousel";
+import DestinationBannerCarousel from "../components/home/DestinationBannerCarousel";
 
 import { trips } from "../data/trips";
 

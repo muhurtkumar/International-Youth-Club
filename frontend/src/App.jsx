@@ -2,9 +2,9 @@ import { useState, useCallback, useEffect, lazy, Suspense } from "react";
 import { BrowserRouter, Routes, Route, useLocation, useNavigate } from "react-router-dom";
 import AnnouncementBar from "./components/AnnouncementBar";
 import Header from "./components/Header";
-import Hero from "./components/Hero";
-import FloatingButtons from "./components/FloatingButtons";
-import ErrorBoundary from "./components/ErrorBoundary";
+import Home from "./pages/Home";
+import FloatingButtons from "./components/ui/FloatingButtons";
+import ErrorBoundary from "./components/ui/ErrorBoundary";
 import Page from "./pages/Page";
 import AboutUs from "./pages/AboutUs";
 import ContactUs from "./pages/ContactUs";
@@ -14,13 +14,12 @@ import TermsAndConditions from "./pages/TermsAndConditions";
 import Support from "./pages/Support";
 import Privacy from "./pages/Privacy";
 import Cancellation from "./pages/Cancellation";
-import FindYourNextTrip from "./components/FindYourNextTrip";
 import Footer from "./components/Footer";
 import BookNow from "./pages/BookNow";
 import ExploreTrips from "./pages/ExploreTrips";
 import Careers from "./pages/Careers";
 
-const MenuDrawer = lazy(() => import("./components/MenuDrawer"));
+const MenuDrawer = lazy(() => import("./components/ui/MenuDrawer"));
 
 function Layout() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -51,7 +50,7 @@ function Layout() {
       <Header onMenu={() => setMenuOpen(true)} />
 
       <Routes>
-        <Route path="/" element={<><Hero /><FindYourNextTrip /></>} />
+        <Route path="/" element={<Home />} />
         <Route path="/explore" element={<ExploreTrips />} /> 
         <Route path="/about-us" element={<AboutUs />} />
         <Route path="/contact-us" element={<ContactUs />} />

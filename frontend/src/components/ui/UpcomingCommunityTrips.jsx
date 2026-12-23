@@ -1,7 +1,7 @@
 import { useState, useRef, useEffect, useCallback, useMemo } from "react";
 import { ChevronLeft, ChevronRight, ChevronDown, Check } from "lucide-react";
 import TripCard from "./TripCard";
-import { upcomingCommunityTrips, priceRanges } from "../data/trips";
+import { upcomingCommunityTrips, priceRanges } from "../../data/trips";
 
 export default function UpcomingCommunityTrips() {
   const [destination, setDestination] = useState("all");
