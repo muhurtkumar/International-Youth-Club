@@ -38,7 +38,7 @@ export default function HeroVideo({ clips, poster, disabled }) {
   };
 
   return (
-    <div className="absolute inset-0 bg-brand-900">
+    <div className="absolute inset-0 ">
       {poster && <img src={poster} alt="" className="absolute inset-0 h-full w-full object-cover" />}
       {!off && refs.map((r, i) => (
         <video key={i} ref={r} muted playsInline preload="auto" onEnded={handleEnded(i)}

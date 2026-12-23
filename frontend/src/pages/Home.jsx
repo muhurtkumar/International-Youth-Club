@@ -12,8 +12,8 @@ export default function Home() {
     return (
         <>
             <HeroVideo />
-            <Hero />
             <MenuDrawer/>
+            <Hero />
             <FindYourNextTrip />    
             <DestinationBannerCarousel />
             <DestinationCarousel/>
