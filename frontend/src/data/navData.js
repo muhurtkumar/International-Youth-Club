@@ -74,7 +74,7 @@ export const drawerSections = [
   { title: "International Tours", items: destinations.international.map((d) => ({ label: `${d.name} Tour`, href: `/tours/${d.slug}`, icon: MapPin })) },
   { title: "Domestic Tours", items: destinations.domestic.map((d) => ({ label: `${d.name} Tour`, href: `/tours/${d.slug}`, icon: Mountain })) },
   { title: "More", items: [
-    { label: "Linktree", href: "https://linktr.ee/", icon: Link2, external: true },
+    { label: "Linktree", href: "https://linktr.ee/iyctravel", icon: Link2, external: true },
     { label: "Careers", href: "/careers", icon: Building2 },
     { label: "Contact Us", href: "/contact-us", icon: MessageCircle },
     { label: "Payment", href: "/payment", icon: IndianRupee },
