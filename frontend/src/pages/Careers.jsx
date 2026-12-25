@@ -1,11 +1,13 @@
 import CareersCulture from "../components/Careers/CareersCulture";
 import CareersHero from "../components/Careers/CareersHero";
+import CareersStats from "../components/Careers/CareersStats";
 
 export default function Careers() {
   return (
     <>
       <CareersHero />
       <CareersCulture />
+      <CareersStats />
     </>
   );
 }
