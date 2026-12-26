@@ -40,7 +40,7 @@ export default function JobCard({ role }) {
 
       {/* Responsibilities */}
       <ul className="mt-4 space-y-2">
-        {role.responsibilities.map((item, index) => (
+        {role.responsibilities.slice(0, 3).map((item, index) => (
           <li
             key={index}
             className="flex items-start gap-2 text-[11px] leading-relaxed text-neutral-600 sm:text-xs"
