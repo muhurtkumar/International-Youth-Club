@@ -1,9 +1,9 @@
 import { ArrowRight } from "lucide-react";
 import { Link } from "react-router-dom";
 
-export default function BlogCard({ blog }) {
+export default function BlogCard({ blog, className = "" }) {
   return (
-    <article className="flex h-full w-[280px] shrink-0 flex-col rounded-3xl border border-neutral-200 bg-white p-3 transition-all duration-300 hover:border-neutral-300 hover:shadow-md sm:w-[300px]">
+    <article className={`flex h-full w-[280px] shrink-0 flex-col rounded-3xl border border-neutral-200 bg-white p-3 transition-all duration-300 hover:border-neutral-300 hover:shadow-md sm:w-[300px] ${className}`}>
 
       {/* Blog Image */}
       <Link
