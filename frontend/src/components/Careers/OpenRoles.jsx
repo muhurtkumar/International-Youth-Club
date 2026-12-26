@@ -1,17 +1,17 @@
 import JobCard from "../ui/JobCard";
 
-const jobCategories = [
+export const jobCategories = [
   {
     name: "Sales",
     roles: [
       {
+        slug: "sales-associate-1",
         title: "Sales Associate",
         type: "Full Time",
         location: "On-Site",
         experience: "0–3 years",
         postedDate: "13 Nov 2026",
         seats: 2,
-        link: "/contact-us",
         responsibilities: [
           "Connect with online inquiries and transform them into bookings for our trips",
           "Achieve monthly sales targets and help grow our travel community",
@@ -19,13 +19,13 @@ const jobCategories = [
         ],
       },
       {
+        slug: "sales-associate-2",
         title: "Sales Associate",
         type: "Full Time",
         location: "On-Site",
         experience: "0–3 years",
         postedDate: "13 Nov 2026",
         seats: 2,
-        link: "/contact-us",
         responsibilities: [
           "Connect with online inquiries and transform them into bookings for our trips",
           "Achieve monthly sales targets and help grow our travel community",
@@ -78,7 +78,7 @@ export default function OpenRoles() {
               {/* Job Cards */}
               <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
                 {category.roles.map((role) => (
-                  <JobCard key={role.title} role={role} />
+                  <JobCard key={role.slug} role={role} />
                 ))}
               </div>
 
