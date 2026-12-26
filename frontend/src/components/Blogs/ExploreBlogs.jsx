@@ -55,7 +55,7 @@ export default function ExploreBlogs() {
   return (
     <section
       ref={sectionRef}
-      className="w-full scroll-mt-24 bg-white px-5 pb-12 sm:px-8 sm:pb-14 lg:px-10 lg:pb-16"
+      className="w-full scroll-mt-24 bg-white px-5 pb-2 sm:px-8 sm:pb-4 lg:px-10 lg:pb-6"
     >
       <div className="mx-auto max-w-[1800px]">
 
