@@ -23,6 +23,19 @@ export const jobCategories = [
           "Maintain accurate records of bookings, client interactions, and payments",
           "Help travelers navigate any issues professionally",
         ],
+        whatYouBring: [
+          "Stellar communication skills",
+          "Passion for travel that inspires others",
+          "Customer-first attitude with ability to make clients feel special",
+          "Strong multitasking abilities and teamwork orientation",
+          "Knowledge of the travel industry (preferred but not required)",
+        ],
+
+        whoThrivesHere: [
+          "Individuals eager to learn and grow within the travel industry",
+          "Passionate travel enthusiasts willing to learn from experiences",
+          "Future entrepreneurs with vision and drive",
+        ],
       },
       {
         slug: "sales-associate-2",

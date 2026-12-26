@@ -2,6 +2,7 @@ import { useParams } from "react-router-dom";
 import JobDetailsHero from "../components/JobDetails/JobDetailsHero";
 import JobRoleSnapshot from "../components/JobDetails/JobRoleSnapshot";
 import JobResponsibilities from "../components/JobDetails/JobResponsibilities";
+import JobExpectations from "../components/JobDetails/JobExpectations";
 import { jobCategories } from "../components/Careers/OpenRoles";
 
 export default function JobDetails() {
@@ -33,6 +34,7 @@ export default function JobDetails() {
       <JobDetailsHero role={selectedJob} team={selectedJob.team} />
       <JobRoleSnapshot role={selectedJob} team={selectedJob.team} />
       <JobResponsibilities role={selectedJob} />
+      <JobExpectations role={selectedJob} />
     </>
   );
 }
