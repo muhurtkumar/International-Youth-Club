@@ -17,7 +17,7 @@ export default function PaymentsHero() {
             Payments
           </p>
 
-          <h1 className="text-2xl leading-[0.98] font-extrabold tracking-[-0.045em] text-ink-800 sm:text-3xl md:text-4xl lg:text-[46px]">
+          <h1 className="text-2xl leading-[0.98] font-extrabold tracking-[-0.045em] text-ink-800 sm:text-3xl md:text-4xl lg:text-[42px]">
             Payments Made Easy
           </h1>
 
