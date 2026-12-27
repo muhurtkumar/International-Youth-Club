@@ -7,7 +7,7 @@ export default function BlogCard({ blog, className = "" }) {
 
       {/* Blog Image */}
       <Link
-        to={`/blogs/${blog.slug}`}
+        to={`/travel-blogs/${blog.slug}`}
         className="block cursor-pointer overflow-hidden rounded-xl"
       >
         <img
@@ -28,7 +28,7 @@ export default function BlogCard({ blog, className = "" }) {
 
         {/* Title */}
         <Link
-          to={`/blogs/${blog.slug}`}
+          to={`/travel-blogs/${blog.slug}`}
           className="mt-2 cursor-pointer text-xs leading-relaxed font-semibold text-ink-800 transition-colors hover:text-brand-600 sm:text-[13px]"
         >
           {blog.title}
@@ -41,7 +41,7 @@ export default function BlogCard({ blog, className = "" }) {
 
         {/* Read More */}
         <Link
-          to={`/blogs/${blog.slug}`}
+          to={`/travel-blogs/${blog.slug}`}
           className="mt-auto inline-flex cursor-pointer items-center gap-1 pt-2 text-[10px] font-medium text-brand-500 transition-colors hover:text-brand-700 sm:text-[11px]"
         >
           Read More
