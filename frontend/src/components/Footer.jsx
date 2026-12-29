@@ -54,17 +54,15 @@ function WhatsAppIcon({ size = 18 }) {
 
 const footerFounders = [
   {
-    name: "Sanyam Sharma",
-    handle: "@sharmajikabaddabeta",
-    initial: "S",
-    href: "/founders/sanyam",
+    name: "Laviral Kalra",
+    handle: "@laviralkalra",
+    initial: "L",
     gradient: "from-orange-500 to-yellow-400",
   },
   {
-    name: "Sourabh Singh",
-    handle: "@damnsourabh",
-    initial: "S",
-    href: "/founders/sourabh",
+    name: "Ankit Verma",
+    handle: "@ankitverma",
+    initial: "A",
     gradient: "from-blue-600 to-sky-400",
   },
 ];

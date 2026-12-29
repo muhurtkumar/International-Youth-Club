@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { Phone, Menu as MenuIcon, ChevronDown } from "lucide-react";
-import { mainNav, destinations, founders } from "../data/navData";
+import { mainNav, destinations } from "../data/navData";
 
 function InstagramIcon({ size = 20, className = "" }) {
   return (
@@ -42,20 +42,6 @@ const INSTAGRAM_URL =
   "https://www.instagram.com/internationalyouthclub?lqvp=MWNrc2o3ZWZ5bXRidw%3D%3D";
 
 function DropPanel({ menu }) {
-  if (menu === "founders")
-    return (
-      <div className="mx-auto flex max-w-3xl flex-wrap gap-3 p-5">
-        {founders.map((f) => (
-          <a
-            key={f.name}
-            href={f.href}
-            className="rounded-xl bg-brand-50 px-5 py-3 text-sm font-medium text-brand-900 hover:bg-brand-100"
-          >
-            {f.name}
-          </a>
-        ))}
-      </div>
-    );
   const list = destinations[menu];
   if (!list)
     return (

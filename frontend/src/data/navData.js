@@ -29,7 +29,6 @@ export const destinations = {
 export const mainNav = [
   { label: "Explore", href: "/explore", emoji: "🧭" },
   { label: "Upcoming Trips", href: "/upcoming", emoji: "🗓️" },
-  { label: "Travel With Founders", menu: "founders", emoji: "🧳" },
   { label: "Christmas & NY Sale", href: "/sale", emoji: "🎄", badge: "Sale" },
   { label: "Testimonials", href: "/testimonials", emoji: "💛" },
   { label: "Best Sellers", menu: "best" },
@@ -38,11 +37,6 @@ export const mainNav = [
   { label: "Events & Festivals", href: "/events", emoji: "🎉" },
   { label: "Long Weekends", href: "/long-weekends", emoji: "😎" },
   { label: "Blogs", href: "/travel-blogs", emoji: "📌" },
-];
-
-export const founders = [
-  { name: "Sanyam Sharma", href: "/founders/sanyam" },
-  { name: "Sourabh Singh", href: "/founders/sourabh" },
 ];
 
 /* ---- Side drawer. Sections render in order. ---- */
@@ -57,7 +51,6 @@ export const drawerSections = [
     { label: "Who Travel With Us", href: "/who", icon: Users },
     { label: "What We Offer", href: "/what-we-offer", icon: Ticket },
   ]},
-  { title: "Travel With Founders", items: founders.map((f) => ({ label: f.name, href: f.href, icon: User })) },
   { title: "For You", items: [
     { label: "Upcoming Trips", href: "/upcoming", icon: PlaneTakeoff },
     { label: "Summer Destinations", href: "/summer", icon: Sun },
