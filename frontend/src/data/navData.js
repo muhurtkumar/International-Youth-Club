@@ -46,7 +46,7 @@ export const drawerSections = [
     { label: "Christmas & New Year Sale", href: "/sale", icon: TreePine },
     { label: "Reels", href: "/reels", icon: PlayCircle },
     { label: "Testimonials", href: "/testimonials", icon: Heart },
-    { label: "Sale Offers", href: "/offers", icon: ExternalLink },
+    { label: "Sale Offers", href: "/sale/offers", icon: ExternalLink },
     { label: "About Us", href: "/about-us", icon: HeartHandshake },
     { label: "Who Travel With Us", href: "/who", icon: Users },
     { label: "What We Offer", href: "/what-we-offer", icon: Ticket },
