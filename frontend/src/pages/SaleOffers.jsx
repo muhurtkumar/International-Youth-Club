@@ -8,7 +8,7 @@ export default function SaleOffers() {
   const [selectedOffer, setSelectedOffer] = useState(null);
 
   return (
-    <main className="bg-neutral-50/70">
+    <main className="bg-neutral-50/70 pb-16 sm:pb-20">
       <SaleOffersHero />
       <AboutOffersCard />
       {saleTripCarousels.map((section) => (
