@@ -94,7 +94,6 @@ const supportLinks = [
   { label: "Payment", href: "/payment" },
   { label: "No COST EMI", href: "/emi" },
   { label: "Feedback Form", href: "/feedback" },
-  { label: "Visa Assistance", href: "/visa" },
 ];
 
 const termsLinks = [
