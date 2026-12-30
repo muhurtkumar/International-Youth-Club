@@ -22,6 +22,7 @@ import JobDetails from "./pages/JobDetails";
 import Blogs from "./pages/Blogs";
 import BlogDetails from "./pages/BlogDetails";
 import Payment from "./pages/Payment";
+import WriteForUs from "./pages/WriteForUs";
 
 const MenuDrawer = lazy(() => import("./components/ui/MenuDrawer"));
 
@@ -70,6 +71,7 @@ function Layout() {
         <Route path="/travel-blogs" element={<Blogs />} />
         <Route path="/travel-blogs/:slug" element={<BlogDetails />} />
         <Route path="/payment" element={<Payment />} />
+        <Route path="/write-for-us" element={<WriteForUs />} />
         <Route path="*" element={<Page />} />
       </Routes>
 

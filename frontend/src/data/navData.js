@@ -80,7 +80,7 @@ export const drawerSections = [
     { label: "Payment", href: "/payment", icon: IndianRupee },
     { label: "No Cost EMI", href: "/emi", icon: CreditCard },
     { label: "Gift Cards", href: "/gift-cards", icon: Gift },
-    { label: "Write for Us", href: "/write", icon: PenTool },
+    { label: "Write for Us", href: "/write-for-us", icon: PenTool },
     { label: "Disclaimer", href: "/disclaimer", icon: AlertTriangle },
     { label: "Terms & Conditions", href: "/terms", icon: FileText },
     { label: "Privacy Policy", href: "/privacy", icon: Shield },
