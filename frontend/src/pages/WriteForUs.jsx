@@ -1,3 +1,4 @@
+import ContentGuidelines from "../components/WriteForUs/ContentGuidelines";
 import WhyContribute from "../components/WriteForUs/WhyContribute";
 import WriteForUsHero from "../components/WriteForUs/WriteForUsHero";
 
@@ -6,6 +7,7 @@ export default function WriteForUs() {
     <>
       <WriteForUsHero />
       <WhyContribute />
+      <ContentGuidelines />
     </>
   );
 }
