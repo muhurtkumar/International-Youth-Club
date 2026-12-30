@@ -54,17 +54,15 @@ function WhatsAppIcon({ size = 18 }) {
 
 const footerFounders = [
   {
-    name: "Sanyam Sharma",
-    handle: "@sharmajikabaddabeta",
-    initial: "S",
-    href: "/founders/sanyam",
+    name: "Laviral Kalra",
+    handle: "@laviralkalra",
+    initial: "L",
     gradient: "from-orange-500 to-yellow-400",
   },
   {
-    name: "Sourabh Singh",
-    handle: "@damnsourabh",
-    initial: "S",
-    href: "/founders/sourabh",
+    name: "Ankit Verma",
+    handle: "@ankitverma",
+    initial: "A",
     gradient: "from-blue-600 to-sky-400",
   },
 ];
@@ -86,7 +84,7 @@ const aboutLinks = [
   { label: "Our Story", href: "/about-us" },
   { label: "Testimonials", href: "/testimonials" },
   { label: "Careers", href: "/careers" },
-  { label: "Who Travel With Us", href: "/who" },
+  { label: "Who Travel With Us", href: "/who-travel-with-us" },
   { label: "What We Offer", href: "/what-we-offer" },
 ];
 
@@ -96,7 +94,6 @@ const supportLinks = [
   { label: "Payment", href: "/payment" },
   { label: "No COST EMI", href: "/emi" },
   { label: "Feedback Form", href: "/feedback" },
-  { label: "Visa Assistance", href: "/visa" },
 ];
 
 const termsLinks = [

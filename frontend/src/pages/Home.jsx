@@ -4,7 +4,6 @@ import DestinationBannerCarousel from "../components/home/DestinationBannerCarou
 import HeroVideo from "../components/home/HeroVideo";
 import MenuDrawer from "../components/ui/MenuDrawer";
 import DestinationCarousel from "../components/home/DestinationCarousel";
-import VisaAssistance from "../components/home/VisaAssistance";
 import TravelRevolution from "../components/home/TravelRevolution";
 
 
@@ -17,7 +16,6 @@ export default function Home() {
             <FindYourNextTrip />    
             <DestinationBannerCarousel />
             <DestinationCarousel/>
-            <VisaAssistance/>
             <TravelRevolution/>
         </>
     );
