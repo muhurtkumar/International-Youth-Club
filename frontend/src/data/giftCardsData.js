@@ -11,10 +11,10 @@ export const giftCardStats = [
 ];
 
 export const capsulePhotos = [
-  { src: mountainsImg, alt: "Group overlooking misty Himalayan peaks" },
-  { src: trailsImg, alt: "Scenic pine forest and mountain trail view" },
-  { src: life1Img, alt: "International Youth Club travelers in green mountain meadow" },
-  { src: life2Img, alt: "Smiling friends capturing memories on a group trip" },
+  { src: mountainsImg, alt: "Friends overlooking vast green Himalayan mountain ridges" },
+  { src: trailsImg, alt: "Looking straight up through tall evergreen pine canopy" },
+  { src: life1Img, alt: "Lush alpine meadow surrounded by pine forests and snow peaks" },
+  { src: life2Img, alt: "Smiling young travelers taking a group selfie outdoors" },
 ];
 
 export const giftCards = [
@@ -160,5 +160,87 @@ export const giftCards = [
     headlineColor: "#f5df33",
     headlineSize: "text-[28px] sm:text-[30px]",
     artType: "best-friends",
+  },
+];
+
+export const giftCardSteps = [
+  {
+    number: "01",
+    icon: "gift",
+    title: "Select the vibe",
+    description:
+      "Pick from curated templates or brief us on the story you want the card to tell.",
+  },
+  {
+    number: "02",
+    icon: "mail",
+    title: "Personalise the message",
+    description:
+      "Add heartfelt notes, brand assets, or QR-linked surprises for the recipient.",
+  },
+  {
+    number: "03",
+    icon: "star",
+    title: "Load the balance",
+    description:
+      "Set the denomination, schedule the release, and confirm instant email delivery.",
+  },
+];
+
+export const giftCardUseCases = [
+  {
+    icon: "calendar",
+    title: "Milestones & celebrations",
+    description:
+      "Birthdays, anniversaries, farewells, and wedding surprises that feel truly cinematic.",
+  },
+  {
+    icon: "users",
+    title: "Corporate gifting",
+    description:
+      "Reward teams, woo clients, or craft tiered incentives for your high performers.",
+  },
+  {
+    icon: "star",
+    title: "Creator & influencer drops",
+    description:
+      "Partner with us for limited-edition experiences your community can unlock instantly.",
+  },
+  {
+    icon: "gift",
+    title: "Thoughtful thank-yous",
+    description:
+      "Send gratitude to mentors, investors, or inner circles with journeys they'll remember.",
+  },
+];
+
+export const giftCardEssentials = [
+  "Valid for 24 months from activation across all International Youth Club itineraries.",
+  "Redeemable in parts—unused balances stay active until expiry.",
+  "One active voucher per booking; stackable with bespoke offers on request.",
+  "Non-refundable but transferable with concierge approval.",
+  "Rapid assistance via our travel desk for bookings and upgrades.",
+];
+
+export const giftCardFaqs = [
+  {
+    question: "Can I customise the denomination?",
+    answer:
+      "Yes. Choose any value between ₹1,000 and ₹1,00,000 or create tiered bundles for larger teams.",
+  },
+  {
+    question: "How do recipients receive the gift card?",
+    answer:
+      "Email delivery with interactive storytelling, scheduled exactly when you want recipients to be surprised.",
+  },
+  {
+    question: "What if the trip exceeds the gift balance?",
+    answer:
+      "Recipients can top up the differential instantly via our payment link or get in touch for assistance.",
+  },
+  {
+    question: "Do cards work for international trips?",
+    answer:
+      "Absolutely. Gift cards unlock both Indian and global escapes curated by our travel designers.",
   },
 ];
