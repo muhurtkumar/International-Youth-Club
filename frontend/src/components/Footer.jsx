@@ -77,7 +77,7 @@ const exploreLinks = [
   { label: "Travel Blogs", href: "/travel-blogs" },
   { label: "Corporate Tours", href: "/corporate" },
   { label: "Gift Cards", href: "/gift-cards" },
-  { label: "Write for Us", href: "/write" },
+  { label: "Write for Us", href: "/write-for-us" },
 ];
 
 const aboutLinks = [

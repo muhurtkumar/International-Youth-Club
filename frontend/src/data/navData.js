@@ -48,7 +48,7 @@ export const drawerSections = [
     { label: "Testimonials", href: "/testimonials", icon: Heart },
     { label: "Sale Offers", href: "/sale/offers", icon: ExternalLink },
     { label: "About Us", href: "/about-us", icon: HeartHandshake },
-    { label: "Who Travel With Us", href: "/who", icon: Users },
+    { label: "Who Travel With Us", href: "/who-travel-with-us", icon: Users },
     { label: "What We Offer", href: "/what-we-offer", icon: Ticket },
   ]},
   { title: "For You", items: [

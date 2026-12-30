@@ -14,7 +14,7 @@ export default function WriteForUsHero() {
         </h1>
 
         {/* Description */}
-        <p className="mt-3 max-w-[850px] text-xs leading-relaxed text-neutral-600 sm:text-sm md:text-base lg:text-lg">
+        <p className="mt-3 max-w-[850px] text-xs leading-relaxed text-neutral-600 sm:text-sm md:text-base lg:text-md">
           Share your travel stories, insights, and expertise with our
           community of passionate travelers
         </p>
