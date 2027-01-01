@@ -29,9 +29,9 @@ function CorporatePhilosophy() {
   return (
     <section
       aria-labelledby="corporate-philosophy-heading"
-      className="bg-brand-50/45 py-14 sm:py-16 lg:py-20"
+      className="bg-brand-50 py-14 sm:py-16 lg:py-20"
     >
-      <div className="mx-auto w-full max-w-[1350px] px-5 sm:px-8 lg:px-3">
+      <div className="mx-auto w-full max-w-[1450px] px-5 sm:px-8 lg:px-3">
         {/* Header row: split editorial title + primary green CTA */}
         <div className="flex flex-col gap-6 sm:gap-8 lg:flex-row lg:items-end lg:justify-between">
           <div className="max-w-2xl">
