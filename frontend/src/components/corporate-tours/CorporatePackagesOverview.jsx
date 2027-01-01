@@ -1,5 +1,10 @@
-import { memo, useCallback, useId, useState } from "react";
-import { Building2, CheckCircle2, ChevronDown, ShieldCheck } from "lucide-react";
+import { memo, useCallback, useId, useRef, useState } from "react";
+import {
+  Building2,
+  CheckCircle2,
+  ChevronDown,
+  ShieldCheck,
+} from "lucide-react";
 
 const AUDIENCE_ITEMS = [
   "HR teams planning annual company offsites",
@@ -20,7 +25,12 @@ const WHY_CHOOSE_ITEMS = [
 function CorporatePackagesOverview() {
   const [expanded, setExpanded] = useState(false);
   const panelId = useId();
+  const toggleBtnRef = useRef(null);
   const toggle = useCallback(() => setExpanded((prev) => !prev), []);
+  const collapseFromBottom = useCallback(() => {
+    toggleBtnRef.current?.focus({ preventScroll: true });
+    setExpanded(false);
+  }, []);
 
   return (
     <section
@@ -42,17 +52,20 @@ function CorporatePackagesOverview() {
                   id="corporate-packages-overview-heading"
                   className="mt-3 text-2xl font-extrabold leading-tight tracking-tight text-ink-800 sm:text-3xl"
                 >
-                  Corporate Tours <span className="text-brand-600">Packages</span>
+                  Corporate Tours{" "}
+                  <span className="text-brand-600">Packages</span>
                 </h2>
 
                 <p className="mt-3 text-[15px] leading-relaxed text-neutral-600 sm:text-base">
-                  At International Youth Club, our Corporate Tour Packages are designed to help
-                  companies organize seamless offsites, team outings, leadership retreats, and
-                  incentive travel programs with complete end-to-end management.
+                  At International Youth Club, our Corporate Tour Packages are
+                  designed to help companies organize seamless offsites, team
+                  outings, leadership retreats, and incentive travel programs
+                  with complete end-to-end management.
                 </p>
               </div>
 
               <button
+                ref={toggleBtnRef}
                 type="button"
                 onClick={toggle}
                 aria-expanded={expanded}
@@ -72,13 +85,26 @@ function CorporatePackagesOverview() {
             {!expanded && (
               <div className="mt-6 flex flex-col gap-2 border-t border-brand-100 pt-5 text-sm font-medium text-neutral-500 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-6 sm:gap-y-2">
                 <span className="inline-flex items-center gap-2">
-                  <Building2 size={15} className="shrink-0 text-brand-600" aria-hidden="true" />
+                  <Building2
+                    size={15}
+                    className="shrink-0 text-brand-600"
+                    aria-hidden="true"
+                  />
                   <span>Who These Corporate Travel Solutions Are For</span>
                 </span>
-                <span aria-hidden="true" className="hidden h-3.5 w-px bg-brand-200 sm:block" />
+                <span
+                  aria-hidden="true"
+                  className="hidden h-3.5 w-px bg-brand-200 sm:block"
+                />
                 <span className="inline-flex items-center gap-2">
-                  <ShieldCheck size={15} className="shrink-0 text-brand-600" aria-hidden="true" />
-                  <span>Why Choose International Youth Club for Corporate Tours?</span>
+                  <ShieldCheck
+                    size={15}
+                    className="shrink-0 text-brand-600"
+                    aria-hidden="true"
+                  />
+                  <span>
+                    Why Choose International Youth Club for Corporate Tours?
+                  </span>
                 </span>
               </div>
             )}
@@ -87,7 +113,7 @@ function CorporatePackagesOverview() {
           {/* Expandable 2-column content panel (CSS grid transition for low CPU overhead) */}
           <div
             id={panelId}
-            aria-hidden={!expanded}
+            inert={!expanded}
             className={`grid transition-[grid-template-rows] duration-300 ease-out ${
               expanded ? "grid-rows-[1fr]" : "grid-rows-[0fr]"
             }`}
@@ -163,12 +189,15 @@ function CorporatePackagesOverview() {
               <div className="flex justify-end border-t border-brand-100 bg-white px-6 py-4 sm:px-8 lg:px-10">
                 <button
                   type="button"
-                  onClick={toggle}
-                  tabIndex={expanded ? 0 : -1}
+                  onClick={collapseFromBottom}
                   className="inline-flex cursor-pointer items-center gap-1.5 text-xs font-bold uppercase tracking-[0.08em] text-brand-700 transition-colors duration-150 hover:text-brand-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-600 focus-visible:ring-offset-2"
                 >
                   <span>Show Less</span>
-                  <ChevronDown size={15} aria-hidden="true" className="rotate-180" />
+                  <ChevronDown
+                    size={15}
+                    aria-hidden="true"
+                    className="rotate-180"
+                  />
                 </button>
               </div>
             </div>
