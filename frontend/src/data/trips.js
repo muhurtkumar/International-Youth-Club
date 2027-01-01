@@ -20,9 +20,33 @@ const TCS = "per person + 5% GST + 2% TCS"; // international trips
    date: YYYY-MM-DD | oldPrice: optional (shows strike-through + "Save" badge)
    moreDates: extra departures | isNew: shows "New" instead of rating */
 export const trips = [
-  { slug: "russia-winter", title: "Russia in Winter: Moscow, Murmansk Northern Lights & St Petersburg",
-    date: "2027-01-14", moreDates: 0, days: 9, rating: 4.9, reviews: 20, price: 174999, pdfUrl: "/trips/russia-winter.pdf", oldPrice: 200999, tax: TCS,
-    tags: ["best", "international"], images: [HanoiImage, "/trips/russia-2.jpg", "/trips/russia-3.jpg"] },
+  {
+    slug: "russia-winter",
+    title: "Russia in Winter: Moscow, Murmansk Northern Lights & St Petersburg",
+    date: "2027-01-14",
+    moreDates: 0,
+    days: 9,
+    rating: 4.9,
+    reviews: 20,
+    price: 174999,
+    pdfUrl: "/trips/russia-winter.pdf",
+    oldPrice: 200999,
+    tax: TCS,
+    tags: ["best", "international"],
+    images: [HanoiImage, "/trips/russia-2.jpg", "/trips/russia-3.jpg"],
+
+    itinerary: [
+      { day: 1, title: "Arrival in Moscow and hotel transfer" },
+      { day: 2, title: "Explore Moscow city and Red Square" },
+      { day: 3, title: "Moscow sightseeing and local experiences" },
+      { day: 4, title: "Travel from Moscow to Murmansk" },
+      { day: 5, title: "Murmansk sightseeing and Northern Lights experience" },
+      { day: 6, title: "Explore Murmansk and Arctic activities" },
+      { day: 7, title: "Travel to St Petersburg" },
+      { day: 8, title: "St Petersburg city sightseeing" },
+      { day: 9, title: "Departure from St Petersburg" },
+    ],
+  },
   { slug: "north-vietnam", title: "The North Vietnam Route",
     date: "2027-01-18", moreDates: 2, days: 11, rating: 4.9, reviews: 100, price: 95999, oldPrice: 101999, tax: TCS,
     tags: ["international", "backpacking"], images: ["/trips/vietnam-1.jpg"] },

@@ -1,16 +1,28 @@
+import { useState } from "react";
 import { useParams, Link } from "react-router-dom";
 import { ArrowLeft } from "lucide-react";
 
 import { trips } from "../data/trips";
 import TripDetailsHero from "../components/TripDetails/TripDetailsHero";
+import TripDetailsNavigation from "../components/TripDetails/TripDetailsNavigation";
+import TripDetailsOverview from "../components/TripDetails/TripDetailsOverview";
+import TripBookingSidebar from "../components/TripDetails/TripBookingSidebar";
+
+const tabs = [
+  { id: "overview", label: "Overview" },
+  { id: "itinerary", label: "Itinerary" },
+  { id: "good-to-know", label: "Good to know" },
+  { id: "about", label: "About" },
+  { id: "payment", label: "Payment" },
+  { id: "ask-us", label: "Ask us" },
+];
 
 export default function TripDetails() {
   const { slug } = useParams();
+  const [activeTab, setActiveTab] = useState("overview");
 
-  // Find the selected trip
   const trip = trips.find((item) => item.slug === slug);
 
-  // Trip not found
   if (!trip) {
     return (
       <main className="flex min-h-[70vh] flex-col items-center justify-center bg-white px-5 text-center">
@@ -23,7 +35,7 @@ export default function TripDetails() {
         </p>
 
         <Link
-          to="/trips"
+          to="/explore"
           className="mt-6 inline-flex cursor-pointer items-center gap-2 rounded-full bg-[#191919] px-5 py-3 text-sm font-semibold text-white transition hover:bg-brand-700"
         >
           <ArrowLeft size={16} />
@@ -33,10 +45,55 @@ export default function TripDetails() {
     );
   }
 
+  const renderTabContent = () => {
+    switch (activeTab) {
+      case "overview":
+        return (
+            <TripDetailsOverview
+                trip={trip}
+                onNavigateToItinerary={() => setActiveTab("itinerary")}
+            />
+        );
+
+      case "itinerary":
+      case "good-to-know":
+      case "about":
+      case "payment":
+      case "ask-us":
+        return (
+          <div className="rounded-xl border border-neutral-200 bg-white p-6">
+            <h2 className="text-lg font-bold text-ink-800">
+              {tabs.find((tab) => tab.id === activeTab)?.label}
+            </h2>
+            <p className="mt-2 text-xs text-neutral-500">
+              Information coming soon.
+            </p>
+          </div>
+        );
+
+      default:
+        return null;
+    }
+  };
+
   return (
     <main className="w-full bg-white">
-      {/* Trip Hero */}
       <TripDetailsHero trip={trip} />
+
+      <TripDetailsNavigation
+        activeTab={activeTab}
+        onTabChange={setActiveTab}
+      />
+
+      <div className="mx-auto grid max-w-[1800px] grid-cols-1 items-start gap-5 px-5 py-5 sm:px-8 lg:grid-cols-[minmax(0,2fr)_minmax(300px,0.95fr)] lg:gap-6 lg:px-10">
+        {/* Changing Left Content */}
+        <div className="min-w-0">
+          {renderTabContent()}
+        </div>
+
+        {/* Persistent Right Booking Sidebar */}
+        <TripBookingSidebar trip={trip} />
+      </div>
     </main>
   );
 }
