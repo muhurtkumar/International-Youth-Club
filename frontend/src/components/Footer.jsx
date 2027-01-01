@@ -75,7 +75,7 @@ const exploreLinks = [
   { label: "Experiential Trips", href: "/experiential" },
   { label: "Events & Festivals", href: "/events" },
   { label: "Travel Blogs", href: "/travel-blogs" },
-  { label: "Corporate Tours", href: "/corporate" },
+  { label: "Corporate Tours", href: "/corporate-tours" },
   { label: "Gift Cards", href: "/gift-cards" },
   { label: "Write for Us", href: "/write-for-us" },
 ];

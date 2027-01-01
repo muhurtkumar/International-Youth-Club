@@ -26,6 +26,7 @@ import WriteForUs from "./pages/WriteForUs";
 import SaleOffers from "./pages/SaleOffers";
 import GiftCards from "./pages/GiftCards";
 import WhoTravelWithUs from "./pages/WhoTravelWithUs";
+import CorporateTours from "./pages/CorporateTours";
 
 const MenuDrawer = lazy(() => import("./components/ui/MenuDrawer"));
 
@@ -80,6 +81,7 @@ function Layout() {
         <Route path="/who-travel-with-us" element={<WhoTravelWithUs />} />
         <Route path="*" element={<Page />} />
         <Route path="/who-travel-with-us" element={<WhoTravelWithUs />} />
+        <Route path="/corporate-tours" element={<CorporateTours />} />
       </Routes>
 
       <Footer />
