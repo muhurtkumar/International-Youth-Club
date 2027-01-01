@@ -22,6 +22,7 @@ import JobDetails from "./pages/JobDetails";
 import Blogs from "./pages/Blogs";
 import BlogDetails from "./pages/BlogDetails";
 import Payment from "./pages/Payment";
+import WriteForUs from "./pages/WriteForUs";
 import SaleOffers from "./pages/SaleOffers";
 import GiftCards from "./pages/GiftCards";
 import WhoTravelWithUs from "./pages/WhoTravelWithUs";
@@ -74,7 +75,9 @@ function Layout() {
         <Route path="/travel-blogs/:slug" element={<BlogDetails />} />
         <Route path="/sale/offers" element={<SaleOffers />} />
         <Route path="/payment" element={<Payment />} />
+        <Route path="/write-for-us" element={<WriteForUs />} />
         <Route path="/gift-cards" element={<GiftCards />} />
+        <Route path="/who-travel-with-us" element={<WhoTravelWithUs />} />
         <Route path="*" element={<Page />} />
         <Route path="/who-travel-with-us" element={<WhoTravelWithUs />} />
       </Routes>

@@ -48,7 +48,7 @@ export const drawerSections = [
     { label: "Testimonials", href: "/testimonials", icon: Heart },
     { label: "Sale Offers", href: "/sale/offers", icon: ExternalLink },
     { label: "About Us", href: "/about-us", icon: HeartHandshake },
-    { label: "Who Travel With Us", href: "/who", icon: Users },
+    { label: "Who Travel With Us", href: "/who-travel-with-us", icon: Users },
     { label: "What We Offer", href: "/what-we-offer", icon: Ticket },
   ]},
   { title: "For You", items: [
@@ -73,7 +73,7 @@ export const drawerSections = [
     { label: "Payment", href: "/payment", icon: IndianRupee },
     { label: "No Cost EMI", href: "/emi", icon: CreditCard },
     { label: "Gift Cards", href: "/gift-cards", icon: Gift },
-    { label: "Write for Us", href: "/write", icon: PenTool },
+    { label: "Write for Us", href: "/write-for-us", icon: PenTool },
     { label: "Disclaimer", href: "/disclaimer", icon: AlertTriangle },
     { label: "Terms & Conditions", href: "/terms", icon: FileText },
     { label: "Privacy Policy", href: "/privacy", icon: Shield },
