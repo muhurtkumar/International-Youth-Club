@@ -2,7 +2,7 @@ export default function WhoHero() {
   return (
     <section
       aria-label="Who Travels With Us"
-      className="relative bg-[#050505] px-5 pb-12 pt-16 text-center text-white sm:px-8 sm:pb-16 sm:pt-20 lg:px-12 lg:pt-24"
+      className="relative bg-[#050505] px-5 pb-12  text-center text-white sm:px-8 sm:pb-6 pt-10  sm:pt-12 lg:pt-14"
     >
       <div className="mx-auto max-w-5xl">
         <h1

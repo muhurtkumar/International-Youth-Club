@@ -59,7 +59,7 @@ export default function TravelerSpotlight({ traveler }) {
   return (
     <article
       aria-labelledby={`traveler-${traveler.id}`}
-      className="relative px-5 pb-20 pt-8 text-white sm:px-8 sm:pb-24 sm:pt-12 lg:px-12 lg:pb-28"
+      className="relative px-5  text-white sm:px-8 pb-10 pt-4 sm:pb-12 sm:pt-6 lg:pb-14"
     >
       <div className="mx-auto grid max-w-[1440px] grid-cols-1 items-center gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)] lg:gap-10">
         {/* Left column: circular avatar, name, blue role, bio, Instagram button */}
