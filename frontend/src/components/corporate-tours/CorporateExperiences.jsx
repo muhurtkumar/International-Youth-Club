@@ -217,7 +217,7 @@ function CorporateExperiences() {
           <h2
             id="corporate-experiences-heading"
             className="mt-3 font-extrabold leading-[1.08] tracking-tight text-ink-800 [text-wrap:balance]"
-            style={{ fontSize: "clamp(1.75rem, 3.6vw, 2.75rem)" }}
+            style={{ fontSize: "clamp(1.75rem, 2.6vw, 2.5rem)" }}
           >
             Experiences We&apos;ve <span className="text-brand-600">Curated</span>
           </h2>
