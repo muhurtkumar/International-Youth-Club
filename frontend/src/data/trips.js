@@ -65,6 +65,30 @@ export const trips = [
       { day: 8, title: "St Petersburg city sightseeing" },
       { day: 9, title: "Departure from St Petersburg" },
     ],
+    inclusions: [
+      "6 nights accommodation in 3-star hotels on twin/double sharing",
+      "Daily breakfast (6) and 4 dinners in Thimphu and Paro",
+      "Sustainable Development Fee (SDF) and permit assistance",
+      "Licensed local trip coordinator",
+      "Airport pickup and drop",
+      "All transfers and sightseeing as per itinerary",
+    ],
+
+    exclusions: [
+      "Flights or train to and from the destination",
+      "Lunches, dinners and extra meals or drinks",
+      "Entry fees and transfers not mentioned in the itinerary",
+      "Travel insurance",
+      "Personal expenses and tips",
+      "Costs from events outside our control",
+    ],
+
+    importantNotes: [
+      "Check local rules and regulations before travelling.",
+      "Carry a valid passport and required travel documents.",
+      "Follow local customs and respect local communities.",
+      "Keep personal belongings secure during the trip.",
+    ],
   },
   { slug: "north-vietnam", title: "The North Vietnam Route",
     date: "2027-01-18", moreDates: 2, days: 11, rating: 4.9, reviews: 100, price: 95999, oldPrice: 101999, tax: TCS,

@@ -8,6 +8,7 @@ import TripDetailsNavigation from "../components/TripDetails/TripDetailsNavigati
 import TripDetailsOverview from "../components/TripDetails/TripDetailsOverview";
 import TripBookingSidebar from "../components/TripDetails/TripBookingSidebar";
 import TripDetailsItinerary from "../components/TripDetails/TripDetailsItinerary";
+import TripDetailsGoodToKnow from "../components/TripDetails/TripDetailsGoodToKnow";
 
 const tabs = [
   { id: "overview", label: "Overview" },
@@ -64,6 +65,12 @@ export default function TripDetails() {
             />
         );
       case "good-to-know":
+        return (
+            <TripDetailsGoodToKnow
+                trip={trip}
+                onNavigateToAbout={() => setActiveTab("good-to-know")}
+            />
+        );
       case "about":
       case "payment":
       case "ask-us":
