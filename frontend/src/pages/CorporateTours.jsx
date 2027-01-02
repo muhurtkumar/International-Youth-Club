@@ -5,6 +5,7 @@ import CorporatePackagesOverview from "../components/corporate-tours/CorporatePa
 import CorporateServices from "../components/corporate-tours/CorporateServices";
 import CorporateExperiences from "../components/corporate-tours/CorporateExperiences";
 import CorporatePlaybook from "../components/corporate-tours/CorporatePlaybook";
+import CorporatePartnership from "../components/corporate-tours/CorporatePartnership";
 
 export default function CorporateTours() {
   return (
@@ -15,6 +16,7 @@ export default function CorporateTours() {
       <CorporateServices />
       <CorporateExperiences />
        <CorporatePlaybook />
+       <CorporatePartnership />
     </main>
   );
 }
