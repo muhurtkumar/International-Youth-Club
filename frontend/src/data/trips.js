@@ -36,8 +36,27 @@ export const trips = [
     images: [HanoiImage, "/trips/russia-2.jpg", "/trips/russia-3.jpg"],
 
     itinerary: [
-      { day: 1, title: "Arrival in Moscow and hotel transfer" },
-      { day: 2, title: "Explore Moscow city and Red Square" },
+      {
+        day: 1,
+        title: "Arrival in Moscow and hotel transfer",
+        activities: [
+          "Arrive at Moscow airport.",
+          "Meet the local representative and transfer to the hotel.",
+          "Complete hotel check-in and freshen up.",
+          "Enjoy the rest of the day at leisure.",
+          "Overnight stay in Moscow.",
+        ],
+      },
+      {
+        day: 2,
+        title: "Explore Moscow city",
+        activities: [
+          "Enjoy breakfast at the hotel.",
+          "Explore the city's major attractions.",
+          "Visit local markets and cultural landmarks.",
+          "Return to the hotel for an overnight stay.",
+        ],
+      },
       { day: 3, title: "Moscow sightseeing and local experiences" },
       { day: 4, title: "Travel from Moscow to Murmansk" },
       { day: 5, title: "Murmansk sightseeing and Northern Lights experience" },
