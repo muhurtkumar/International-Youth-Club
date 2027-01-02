@@ -18,7 +18,7 @@ export default function GiftCardUseCases() {
           style={{ fontSize: "clamp(1.75rem, 3vw, 2.35rem)" }}
         >
           When Our Travel Gift Cards{" "}
-          <span className="text-[#5bc0d8]">Shine</span>
+          <span className="text-[#2c972c]">Shine</span>
         </h2>
         <p className="mt-3 max-w-[56ch] text-[15px] leading-relaxed text-neutral-600 sm:text-base">
           Tailor the gesture to the relationship—whether you&apos;re rewarding a team, delighting

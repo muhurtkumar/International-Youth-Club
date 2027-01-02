@@ -12,7 +12,7 @@ export default function TravelGiftCapsule() {
               style={{ fontSize: "clamp(1.75rem, 2.55vw, 2.3rem)" }}
             >
               Choose Your{" "}
-              <span className="text-[#5bc0d8]">Travel Gift Capsule</span>
+              <span className="text-[#2c972c]">Travel Gift Capsule</span>
             </h2>
             <p className="mt-5 max-w-[52ch] text-[15px] leading-relaxed text-neutral-600 sm:text-base">
               From minimalist e-vouchers to immersive digital story cards, every gift card is a

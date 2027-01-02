@@ -25,7 +25,7 @@ export default function GiftCardEssentials() {
                 <li key={rule} className="flex items-start gap-3 text-[15px] leading-relaxed text-neutral-700">
                   <Check
                     size={17}
-                    className="mt-1 shrink-0 text-[#5bc0d8]"
+                    className="mt-1 shrink-0 text-[#2c972c]"
                     aria-hidden="true"
                   />
                   <span>{rule}</span>
