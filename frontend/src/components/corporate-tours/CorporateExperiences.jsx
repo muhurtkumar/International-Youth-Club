@@ -7,21 +7,21 @@ function ClientMark({ logo, name, initials }) {
 
   if (logo && !imgFailed) {
     return (
-      <div className="inline-flex h-8 w-fit items-center rounded-md border border-brand-100 bg-brand-50/50 px-2.5">
+      <div className="inline-flex h-6 w-fit shrink-0 items-center rounded border border-brand-100 bg-brand-50/50 px-1.5">
         <img
           src={logo}
           alt={`${name} logo`}
           loading="lazy"
           decoding="async"
           onError={() => setImgFailed(true)}
-          className="h-5 w-auto max-w-[110px] object-contain"
+          className="h-4 w-auto max-w-[90px] object-contain"
         />
       </div>
     );
   }
 
   return (
-    <span className="inline-flex h-8 items-center rounded-md border border-brand-200/80 bg-brand-50 px-2.5 text-[11px] font-bold tracking-[0.08em] text-brand-700">
+    <span className="inline-flex h-6 shrink-0 items-center rounded border border-brand-200/80 bg-brand-50 px-2 text-[10px] font-bold tracking-[0.06em] text-brand-700">
       {initials}
     </span>
   );
@@ -32,29 +32,29 @@ function MediaPlaceholder({ location, label }) {
     <div
       role="img"
       aria-label={label}
-      className="flex h-full w-full flex-col items-center justify-center bg-[radial-gradient(circle_at_75%_25%,rgba(34,197,94,0.16),transparent_55%),linear-gradient(135deg,#f0fdf4_0%,#dcfce7_100%)] p-6 text-center"
+      className="flex h-full w-full flex-col items-center justify-center bg-[radial-gradient(circle_at_75%_25%,rgba(34,197,94,0.16),transparent_55%),linear-gradient(135deg,#f0fdf4_0%,#dcfce7_100%)] p-4 text-center"
     >
       <span
         aria-hidden="true"
-        className="inline-flex h-12 w-12 items-center justify-center rounded-xl border border-brand-200 bg-white text-brand-600"
+        className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-brand-200 bg-white text-brand-600"
       >
-        <ImageIcon size={22} strokeWidth={1.75} />
+        <ImageIcon size={18} strokeWidth={1.75} />
       </span>
-      <p className="mt-3 text-sm font-semibold text-brand-800">{location}</p>
-      <p className="mt-1 text-xs text-brand-700/75">Add trip photo in corporateStories.js</p>
+      <p className="mt-2.5 text-sm font-semibold text-brand-800">{location}</p>
+      <p className="mt-0.5 text-[11px] text-brand-700/75">Add trip photo in corporateStories.js</p>
     </div>
   );
 }
 
 function StoryMeta({ location, groupSize }) {
   return (
-    <div className="flex flex-wrap items-center gap-x-3.5 gap-y-1 text-xs text-neutral-500">
+    <div className="flex flex-wrap items-center gap-x-2.5 gap-y-0.5 text-[11px] text-neutral-500">
       <span className="inline-flex items-center gap-1 whitespace-nowrap">
-        <MapPin size={13} className="shrink-0 text-brand-600" aria-hidden="true" />
+        <MapPin size={12} className="shrink-0 text-brand-600" aria-hidden="true" />
         <span>{location}</span>
       </span>
       <span className="inline-flex items-center gap-1 whitespace-nowrap">
-        <Users size={13} className="shrink-0 text-brand-600" aria-hidden="true" />
+        <Users size={12} className="shrink-0 text-brand-600" aria-hidden="true" />
         <span>{groupSize}</span>
       </span>
     </div>
@@ -83,9 +83,9 @@ function FeaturedStoryCard({ story }) {
   }, []);
 
   return (
-    <article className="flex h-full flex-col overflow-hidden rounded-2xl border border-brand-200/80 bg-white lg:col-span-7">
-      {/* Photo carousel stage */}
-      <div className="relative aspect-[4/3] w-full overflow-hidden bg-brand-50 sm:aspect-[16/11] lg:aspect-auto lg:min-h-[280px] lg:flex-1">
+    <article className="flex flex-col overflow-hidden rounded-2xl border border-brand-200/80 bg-white lg:col-span-7 lg:h-[556px]">
+      {/* Photo carousel stage (~4:1 photo-to-text ratio, locked against intrinsic image height) */}
+      <div className="relative h-[260px] w-full overflow-hidden bg-brand-50 sm:h-[320px] lg:h-auto lg:min-h-0 lg:flex-1">
         {showImage ? (
           <img
             src={activeSlide.src}
@@ -93,7 +93,7 @@ function FeaturedStoryCard({ story }) {
             loading="lazy"
             decoding="async"
             onError={() => handleError(activeSlide.src)}
-            className="h-full w-full object-cover object-center"
+            className="absolute inset-0 h-full w-full object-cover object-center"
           />
         ) : (
           <MediaPlaceholder location={story.location} label={`${story.name} — ${story.location}`} />
@@ -105,17 +105,17 @@ function FeaturedStoryCard({ story }) {
               type="button"
               onClick={goPrev}
               aria-label={`Previous ${story.name} photo`}
-              className="absolute left-3 top-1/2 inline-flex h-9 w-9 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full bg-white/90 text-ink-800 backdrop-blur-sm transition-colors duration-150 hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-600"
+              className="absolute left-2.5 top-1/2 inline-flex h-8 w-8 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full bg-white/90 text-ink-800 backdrop-blur-sm transition-colors duration-150 hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-600"
             >
-              <ChevronLeft size={18} aria-hidden="true" />
+              <ChevronLeft size={16} aria-hidden="true" />
             </button>
             <button
               type="button"
               onClick={goNext}
               aria-label={`Next ${story.name} photo`}
-              className="absolute right-3 top-1/2 inline-flex h-9 w-9 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full bg-white/90 text-ink-800 backdrop-blur-sm transition-colors duration-150 hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-600"
+              className="absolute right-2.5 top-1/2 inline-flex h-8 w-8 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full bg-white/90 text-ink-800 backdrop-blur-sm transition-colors duration-150 hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-600"
             >
-              <ChevronRight size={18} aria-hidden="true" />
+              <ChevronRight size={16} aria-hidden="true" />
             </button>
 
             {/* Pagination dots */}
@@ -142,17 +142,18 @@ function FeaturedStoryCard({ story }) {
         )}
       </div>
 
-      {/* Light-mode card details */}
-      <div className="border-t border-brand-100 p-5 sm:p-6">
-        <div className="flex flex-wrap items-center justify-between gap-3">
-          <ClientMark logo={story.logo} name={story.name} initials={story.initials} />
+      {/* Compact text footer (~20% of card height) */}
+      <div className="shrink-0 border-t border-brand-100 bg-white px-4 py-3">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div className="flex items-center gap-2.5">
+            <ClientMark logo={story.logo} name={story.name} initials={story.initials} />
+            <h3 className="text-[15px] font-bold leading-tight tracking-tight text-ink-800">
+              {story.name}
+            </h3>
+          </div>
           <StoryMeta location={story.location} groupSize={story.groupSize} />
         </div>
-
-        <h3 className="mt-3.5 text-lg font-bold tracking-tight text-ink-800 sm:text-xl">
-          {story.name}
-        </h3>
-        <p className="mt-1.5 text-[14px] leading-relaxed text-neutral-600">{story.description}</p>
+        <p className="mt-1.5 text-[12.5px] leading-snug text-neutral-600">{story.description}</p>
       </div>
     </article>
   );
@@ -163,8 +164,8 @@ function SecondaryStoryCard({ story }) {
   const showImage = story.image && !imgFailed;
 
   return (
-    <article className="flex flex-1 flex-col overflow-hidden rounded-2xl border border-brand-200/80 bg-white">
-      <div className="aspect-[16/9] w-full overflow-hidden bg-brand-50">
+    <article className="flex flex-col overflow-hidden rounded-2xl border border-brand-200/80 bg-white lg:h-[270px]">
+      <div className="relative h-[195px] w-full overflow-hidden bg-brand-50 sm:h-[215px] lg:h-auto lg:min-h-0 lg:flex-1">
         {showImage ? (
           <img
             src={story.image}
@@ -172,23 +173,25 @@ function SecondaryStoryCard({ story }) {
             loading="lazy"
             decoding="async"
             onError={() => setImgFailed(true)}
-            className="h-full w-full object-cover object-center"
+            className="absolute inset-0 h-full w-full object-cover object-center"
           />
         ) : (
           <MediaPlaceholder location={story.location} label={`${story.name} — ${story.location}`} />
         )}
       </div>
 
-      <div className="flex flex-1 flex-col border-t border-brand-100 p-5">
-        <div className="flex flex-wrap items-center justify-between gap-2.5">
-          <ClientMark logo={story.logo} name={story.name} initials={story.initials} />
+      {/* Compact text footer (~20–25% of card height) */}
+      <div className="shrink-0 border-t border-brand-100 bg-white px-3.5 py-2.5">
+        <div className="flex flex-wrap items-center justify-between gap-1.5">
+          <div className="flex items-center gap-2">
+            <ClientMark logo={story.logo} name={story.name} initials={story.initials} />
+            <h3 className="text-[14px] font-bold leading-tight tracking-tight text-ink-800">
+              {story.name}
+            </h3>
+          </div>
           <StoryMeta location={story.location} groupSize={story.groupSize} />
         </div>
-
-        <h3 className="mt-3 text-base font-bold tracking-tight text-ink-800 sm:text-lg">
-          {story.name}
-        </h3>
-        <p className="mt-1.5 text-[13.5px] leading-relaxed text-neutral-600">
+        <p className="mt-1 line-clamp-2 text-[12px] leading-snug text-neutral-600">
           {story.description}
         </p>
       </div>
@@ -201,9 +204,9 @@ function CorporateExperiences() {
     <section
       id="client-stories"
       aria-labelledby="corporate-experiences-heading"
-      className="scroll-mt-20 border-t border-brand-100 bg-white py-12 sm:py-16 lg:py-20"
+      className="scroll-mt-20 border-t border-brand-100 bg-white py-10 sm:py-12 lg:py-14"
     >
-      <div className="mx-auto w-full max-w-[1200px] px-5 sm:px-8 lg:px-10">
+      <div className="mx-auto w-full max-w-[1450px] px-5 sm:px-8 lg:px-10">
         {/* Header */}
         <div className="max-w-2xl">
           <div className="flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.18em] text-brand-700">
@@ -214,17 +217,17 @@ function CorporateExperiences() {
           <h2
             id="corporate-experiences-heading"
             className="mt-3 font-extrabold leading-[1.08] tracking-tight text-ink-800 [text-wrap:balance]"
-            style={{ fontSize: "clamp(1.85rem, 3.8vw, 2.9rem)" }}
+            style={{ fontSize: "clamp(1.75rem, 3.6vw, 2.75rem)" }}
           >
             Experiences We&apos;ve <span className="text-brand-600">Curated</span>
           </h2>
         </div>
 
-        {/* Asymmetric bento showcase */}
-        <div className="mt-8 grid grid-cols-1 gap-5 sm:mt-10 lg:grid-cols-12">
+        {/* Compact asymmetric bento showcase */}
+        <div className="mt-7 grid grid-cols-1 gap-4 sm:mt-8 lg:grid-cols-12">
           <FeaturedStoryCard story={featuredStory} />
 
-          <div className="flex flex-col gap-5 lg:col-span-5">
+          <div className="flex flex-col gap-4 lg:col-span-5">
             {secondaryStories.map((story) => (
               <SecondaryStoryCard key={story.id} story={story} />
             ))}
