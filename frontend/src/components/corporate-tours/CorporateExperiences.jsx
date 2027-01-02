@@ -216,15 +216,15 @@ function CorporateExperiences() {
 
           <h2
             id="corporate-experiences-heading"
-            className="mt-3 font-extrabold leading-[1.08] tracking-tight text-ink-800 [text-wrap:balance]"
-            style={{ fontSize: "clamp(1.75rem, 2.6vw, 2.5rem)" }}
+            className="mt-5 font-extrabold leading-[1.08] tracking-tight text-ink-800 [text-wrap:balance]"
+            style={{ fontSize: "clamp(1.75rem, 2.6vw, 2.75rem)" }}
           >
             Experiences We&apos;ve <span className="text-brand-600">Curated</span>
           </h2>
         </div>
 
         {/* Compact asymmetric bento showcase */}
-        <div className="mt-7 grid grid-cols-1 gap-4 sm:mt-8 lg:grid-cols-12">
+        <div className="mt-10 grid grid-cols-1 gap-10 sm:mt-8 lg:grid-cols-12">
           <FeaturedStoryCard story={featuredStory} />
 
           <div className="flex flex-col gap-4 lg:col-span-5">
