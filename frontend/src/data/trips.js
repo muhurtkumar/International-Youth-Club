@@ -89,6 +89,26 @@ export const trips = [
       "Follow local customs and respect local communities.",
       "Keep personal belongings secure during the trip.",
     ],
+    about: "Experience the best of Russia on an unforgettable winter journey with Desh Videsh Travels. Explore the iconic streets of Moscow, witness the spectacular Northern Lights in Murmansk, and discover the cultural beauty of St Petersburg. This journey combines winter landscapes, local experiences, cultural landmarks, and memorable adventures.",
+
+    highlights: [
+      {
+        title: "Moscow",
+        description: "Explore Red Square, the Kremlin and iconic city landmarks.",
+      },
+      {
+        title: "Murmansk",
+        description: "Experience the Arctic landscapes and Northern Lights.",
+      },
+      {
+        title: "St Petersburg",
+        description: "Discover historic architecture, palaces and cultural attractions.",
+      },
+      {
+        title: "Northern Lights",
+        description: "Enjoy an unforgettable Arctic night experience.",
+      },
+    ],
   },
   { slug: "north-vietnam", title: "The North Vietnam Route",
     date: "2027-01-18", moreDates: 2, days: 11, rating: 4.9, reviews: 100, price: 95999, oldPrice: 101999, tax: TCS,
