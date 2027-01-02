@@ -10,6 +10,8 @@ import TripBookingSidebar from "../components/TripDetails/TripBookingSidebar";
 import TripDetailsItinerary from "../components/TripDetails/TripDetailsItinerary";
 import TripDetailsGoodToKnow from "../components/TripDetails/TripDetailsGoodToKnow";
 import TripDetailsAbout from "../components/TripDetails/TripDetailsAbout";
+import TripDetailsPricing from "../components/TripDetails/TripDetailsPricing";
+import TripBookingSteps from "../components/TripDetails/TripBookingSteps";
 
 const tabs = [
   { id: "overview", label: "Overview" },
@@ -80,6 +82,12 @@ export default function TripDetails() {
             />
         );
       case "payment":
+        return (
+            <div className="space-y-5">
+                <TripDetailsPricing trip={trip} />
+                <TripBookingSteps />
+            </div>
+        );
       case "ask-us":
         return (
           <div className="rounded-xl border border-neutral-200 bg-white p-6">

@@ -109,6 +109,38 @@ export const trips = [
         description: "Enjoy an unforgettable Arctic night experience.",
       },
     ],
+    tourOptions: [
+      {
+        id: "double",
+        name: "Double Sharing",
+        originalPrice: 34999,
+        price: 34999,
+      },
+    ],
+
+    departures: [
+      {
+        id: "batch-1",
+        startDate: "2027-01-23",
+        endDate: "2027-01-29",
+        duration: "7 days",
+        type: "Community",
+      },
+      {
+        id: "batch-2",
+        startDate: "2027-02-13",
+        endDate: "2027-02-19",
+        duration: "7 days",
+        type: "Community",
+      },
+      {
+        id: "batch-3",
+        startDate: "2027-05-15",
+        endDate: "2027-05-21",
+        duration: "7 days",
+        type: "Community",
+      },
+    ],
   },
   { slug: "north-vietnam", title: "The North Vietnam Route",
     date: "2027-01-18", moreDates: 2, days: 11, rating: 4.9, reviews: 100, price: 95999, oldPrice: 101999, tax: TCS,
