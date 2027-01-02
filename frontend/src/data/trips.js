@@ -36,8 +36,27 @@ export const trips = [
     images: [HanoiImage, "/trips/russia-2.jpg", "/trips/russia-3.jpg"],
 
     itinerary: [
-      { day: 1, title: "Arrival in Moscow and hotel transfer" },
-      { day: 2, title: "Explore Moscow city and Red Square" },
+      {
+        day: 1,
+        title: "Arrival in Moscow and hotel transfer",
+        activities: [
+          "Arrive at Moscow airport.",
+          "Meet the local representative and transfer to the hotel.",
+          "Complete hotel check-in and freshen up.",
+          "Enjoy the rest of the day at leisure.",
+          "Overnight stay in Moscow.",
+        ],
+      },
+      {
+        day: 2,
+        title: "Explore Moscow city",
+        activities: [
+          "Enjoy breakfast at the hotel.",
+          "Explore the city's major attractions.",
+          "Visit local markets and cultural landmarks.",
+          "Return to the hotel for an overnight stay.",
+        ],
+      },
       { day: 3, title: "Moscow sightseeing and local experiences" },
       { day: 4, title: "Travel from Moscow to Murmansk" },
       { day: 5, title: "Murmansk sightseeing and Northern Lights experience" },
@@ -45,6 +64,30 @@ export const trips = [
       { day: 7, title: "Travel to St Petersburg" },
       { day: 8, title: "St Petersburg city sightseeing" },
       { day: 9, title: "Departure from St Petersburg" },
+    ],
+    inclusions: [
+      "6 nights accommodation in 3-star hotels on twin/double sharing",
+      "Daily breakfast (6) and 4 dinners in Thimphu and Paro",
+      "Sustainable Development Fee (SDF) and permit assistance",
+      "Licensed local trip coordinator",
+      "Airport pickup and drop",
+      "All transfers and sightseeing as per itinerary",
+    ],
+
+    exclusions: [
+      "Flights or train to and from the destination",
+      "Lunches, dinners and extra meals or drinks",
+      "Entry fees and transfers not mentioned in the itinerary",
+      "Travel insurance",
+      "Personal expenses and tips",
+      "Costs from events outside our control",
+    ],
+
+    importantNotes: [
+      "Check local rules and regulations before travelling.",
+      "Carry a valid passport and required travel documents.",
+      "Follow local customs and respect local communities.",
+      "Keep personal belongings secure during the trip.",
     ],
   },
   { slug: "north-vietnam", title: "The North Vietnam Route",
